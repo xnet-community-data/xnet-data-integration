@@ -18354,23 +18354,6 @@
   "execution_history": [
     {
       "cancellation_requested_at_utc": null,
-      "execution_cost_credits": 0.124409091,
-      "execution_ended_at": "2026-10-27T05:36:31.99023107Z",
-      "execution_id": "01M5XXRD9QBA6BAQJEP5YXV6P1",
-      "execution_started_at": "2026-10-27T05:36:31.546850808Z",
-      "financial_attempt_id": "6e23ca482f704f0e822ec9f947df64ad",
-      "key": "burns",
-      "performance": "medium",
-      "query_id": 8895090,
-      "query_parameters": {},
-      "result_bytes": 38937,
-      "result_row_count": 302,
-      "shape_version": null,
-      "state": "QUERY_STATE_COMPLETED",
-      "submitted_at_utc": "2026-10-27T05:36:27.242957Z"
-    },
-    {
-      "cancellation_requested_at_utc": null,
       "execution_cost_credits": 0.197058824,
       "execution_ended_at": "2026-10-27T05:36:56.107230804Z",
       "execution_id": "01M5XXS349RAZBY6M5SHXMRK3X",
@@ -37122,6 +37105,23 @@
       "shape_version": null,
       "state": "QUERY_STATE_COMPLETED",
       "submitted_at_utc": "2026-12-04T23:36:52.443832Z"
+    },
+    {
+      "cancellation_requested_at_utc": null,
+      "execution_cost_credits": 0.046029412,
+      "execution_ended_at": "2026-12-05T04:43:29.331865146Z",
+      "execution_id": "01M92878AKPH0SKVZ1DBD0TAWZ",
+      "execution_started_at": "2026-12-05T04:43:27.340257868Z",
+      "financial_attempt_id": "22cba050c7cc47d487c6873efd8db7e5",
+      "key": "bbb_dex",
+      "performance": "medium",
+      "query_id": 8894132,
+      "query_parameters": {
+        "lookback_hours": 26
+      },
+      "shape_version": null,
+      "state": "QUERY_STATE_COMPLETED",
+      "submitted_at_utc": "2026-12-05T04:43:21.396621Z"
     }
   ],
   "external_sources": {
@@ -69168,9 +69168,9 @@
         "unresolved": false
       },
       "exec:01M92878AKPH0SKVZ1DBD0TAWZ": {
-        "cost_credits": null,
+        "cost_credits": 0.046029412,
         "execution_id": "01M92878AKPH0SKVZ1DBD0TAWZ",
-        "incurred_at_utc": null,
+        "incurred_at_utc": "2026-12-05T04:43:29.331865146Z",
         "kind": "execution",
         "liability_id": "exec:01M92878AKPH0SKVZ1DBD0TAWZ",
         "query_id": 8894132,
@@ -69179,7 +69179,7 @@
         },
         "submission_id": "submission:22cba050c7cc47d487c6873efd8db7e5",
         "submitted_at_utc": "2026-12-05T04:43:21.396621Z",
-        "unresolved": true
+        "unresolved": false
       },
       "export_0191a9e1b6eb486e93c0748eb7a0cf39": {
         "basis": "observed_charge_not_inclusion",
@@ -80536,6 +80536,62 @@
         "query_id": 8894132
       },
       "submitted_at_utc": "2026-12-05T04:43:21.396621Z",
+      "terminal_status": {
+        "execution_cost_credits": 0.046029412,
+        "execution_ended_at": "2026-12-05T04:43:29.331865146Z",
+        "execution_id": "01M92878AKPH0SKVZ1DBD0TAWZ",
+        "execution_started_at": "2026-12-05T04:43:27.340257868Z",
+        "expires_at": "2027-03-05T04:43:29.331874Z",
+        "is_execution_finished": true,
+        "query_id": 8894132,
+        "result_metadata": {
+          "column_names": [
+            "block_date",
+            "block_time",
+            "block_slot",
+            "tx_id",
+            "trader_id",
+            "economic_side",
+            "gross_xnet_bought",
+            "gross_xnet_sold",
+            "net_xnet_change",
+            "trade_value_usd",
+            "primary_project",
+            "trade_source",
+            "project_main_id",
+            "quote_symbol",
+            "quote_mint",
+            "decoded_xnet_leg_count"
+          ],
+          "column_types": [
+            "date",
+            "timestamp(3) with time zone",
+            "bigint",
+            "varchar",
+            "varchar",
+            "varchar(10)",
+            "double",
+            "double",
+            "double",
+            "double",
+            "varchar",
+            "varchar",
+            "varchar",
+            "varchar",
+            "varchar",
+            "bigint"
+          ],
+          "datapoint_count": 0,
+          "execution_time_millis": 1991,
+          "pending_time_millis": 408,
+          "result_set_bytes": 0,
+          "row_count": 0,
+          "total_result_set_bytes": 0,
+          "total_row_count": 0
+        },
+        "state": "QUERY_STATE_COMPLETED",
+        "submitted_at": "2026-12-05T04:43:26.931968Z"
+      },
       "timeout_seconds": 360
     }
   },

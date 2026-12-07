@@ -1,26 +1,82 @@
 {
-  "baseline_id": "c10f3f8298efabe712277793ea0d89b8d70f30d3750d4dd45629f72f0080a1c1",
+  "baseline_id": "339286939acc9235c52ef6d76deddf7b48181787a78c82e8121f68c6f8f1785d",
   "capture": {
-    "acquired_at_utc": "2026-12-06T19:15:04.711733Z",
+    "acquired_at_utc": "2026-12-07T01:20:56.679443Z",
     "acquisition": {
-      "attempts": 1,
-      "batch_bytes_read": 5326588,
+      "attempts": 2,
+      "batch_bytes_read": 10652280,
       "context_samples": [
         {
-          "accounts": 478295896,
-          "mint": 478295896
+          "accounts": 478398844,
+          "followup_mint": 478398847,
+          "mint": 478398843
+        },
+        {
+          "accounts": 478398848,
+          "mint": 478398848
         }
       ],
-      "known_response_bytes": 5326644,
+      "known_response_bytes": 10653180,
       "rejected_finalized_slots": [],
       "response_selection": {
-        "accounts_attempt": 1,
+        "accounts_attempt": 2,
         "accounts_method": "batch",
-        "mint_attempt": 1,
+        "mint_attempt": 2,
         "mint_method": "batch"
       },
-      "transport_admission_bytes": 5326644,
+      "transport_admission_bytes": 10653180,
       "transport_requests": [
+        [
+          {
+            "id": "accounts",
+            "jsonrpc": "2.0",
+            "method": "getProgramAccounts",
+            "params": [
+              "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+              {
+                "commitment": "finalized",
+                "dataSlice": {
+                  "length": 165,
+                  "offset": 0
+                },
+                "encoding": "base64",
+                "filters": [
+                  {
+                    "memcmp": {
+                      "bytes": "xNETbUB7cRb3AAu2pNG2pUwQcJ2BHcktfvSB8x1Pq6L",
+                      "offset": 0
+                    }
+                  }
+                ],
+                "withContext": true
+              }
+            ]
+          },
+          {
+            "id": "mint",
+            "jsonrpc": "2.0",
+            "method": "getAccountInfo",
+            "params": [
+              "xNETbUB7cRb3AAu2pNG2pUwQcJ2BHcktfvSB8x1Pq6L",
+              {
+                "commitment": "finalized",
+                "encoding": "base64"
+              }
+            ]
+          }
+        ],
+        {
+          "id": "mint",
+          "jsonrpc": "2.0",
+          "method": "getAccountInfo",
+          "params": [
+            "xNETbUB7cRb3AAu2pNG2pUwQcJ2BHcktfvSB8x1Pq6L",
+            {
+              "commitment": "finalized",
+              "encoding": "base64"
+            }
+          ]
+        },
         [
           {
             "id": "accounts",
@@ -65,7 +121,7 @@
           "jsonrpc": "2.0",
           "method": "getBlockTime",
           "params": [
-            478295896
+            478398848
           ]
         }
       ],
@@ -77,13 +133,13 @@
       "jsonrpc": "2.0",
       "method": "getBlockTime",
       "params": [
-        478295896
+        478398848
       ]
     },
     "block_time_response": {
       "id": "block_time",
       "jsonrpc": "2.0",
-      "result": 1796584503
+      "result": 1796606455
     },
     "endpoint": "https://api.mainnet-beta.solana.com",
     "requests": [
@@ -132,7 +188,7 @@
         "result": {
           "context": {
             "apiVersion": "4.4.2",
-            "slot": 478295896
+            "slot": 478398848
           },
           "value": [
             {
@@ -20242,7 +20298,7 @@
             {
               "account": {
                 "data": [
-                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIXrANn1spK0IUrH0De01vBkULlkYA3zcwUrtehPL46aZ02ofNS/CAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIXrANn1spK0IUrH0De01vBkULlkYA3zcwUrtehPL46aZxOTz24JEAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                   "base64"
                 ],
                 "executable": false,
@@ -59512,20 +59568,6 @@
             {
               "account": {
                 "data": [
-                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIX3utily6QGeusP7FJbtd4zIana4K4Qztai3BQOG2lvsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-                  "base64"
-                ],
-                "executable": false,
-                "lamports": 1513840,
-                "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-                "rentEpoch": 18446744073709551615,
-                "space": 170
-              },
-              "pubkey": "71ksQncaPw2onxFrWPNtXPL4eTxtF3h5GCzkQvZz4drc"
-            },
-            {
-              "account": {
-                "data": [
                   "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIWjB0hMM43PG59xKmG9elfO7m2TqYoU+oRA41kr64BetgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                   "base64"
                 ],
@@ -63334,7 +63376,7 @@
             {
               "account": {
                 "data": [
-                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIW5nEl2t1nOGAf+1DS6iqgwPf6G9AWHDnLVjELl2y6KpZIKlweoNwUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIW5nEl2t1nOGAf+1DS6iqgwPf6G9AWHDnLVjELl2y6KpfIVrEKLNAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                   "base64"
                 ],
                 "executable": false,
@@ -65308,7 +65350,7 @@
             {
               "account": {
                 "data": [
-                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIV0LyliH+w4OYA04acIwcS5MZinIVUOLrZp9JQf2hRW5LUMAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIV0LyliH+w4OYA04acIwcS5MZinIVUOLrZp9JQf2hRW5Jk+AwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                   "base64"
                 ],
                 "executable": false,
@@ -67660,7 +67702,7 @@
             {
               "account": {
                 "data": [
-                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIX9Qh/CO3ixBwwY2M9VfJDPWI/6NLEtABlnuizVMsjGIV7QtH6sTAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIX9Qh/CO3ixBwwY2M9VfJDPWI/6NLEtABlnuizVMsjGIQIyHJUwYgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                   "base64"
                 ],
                 "executable": false,
@@ -81226,7 +81268,7 @@
             {
               "account": {
                 "data": [
-                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIWQZM+kVkGTdapGnGZQ876pGlXTwg90kyDMWv4qcuL2GW7v6jKVBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIWQZM+kVkGTdapGnGZQ876pGlXTwg90kyDMWv4qcuL2GaR1iY3KAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                   "base64"
                 ],
                 "executable": false,
@@ -82962,7 +83004,7 @@
             {
               "account": {
                 "data": [
-                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIUUyPU6zMiXTkZl0Ai+JUVZgCkBSanelrgZEoN4w7qBr0jwKKobAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIUUyPU6zMiXTkZl0Ai+JUVZgCkBSanelrgZEoN4w7qBr7Oj0wQcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                   "base64"
                 ],
                 "executable": false,
@@ -84656,7 +84698,7 @@
             {
               "account": {
                 "data": [
-                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIWIRCty9Jvn+lNVMKbIreH6h3it01ecHUOZZi8IkXN1YLclQ8USZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIWIRCty9Jvn+lNVMKbIreH6h3it01ecHUOZZi8IkXN1YLfkurJdYwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                   "base64"
                 ],
                 "executable": false,
@@ -109128,7 +109170,7 @@
             {
               "account": {
                 "data": [
-                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIV0RRGugMER9XpSyFHhnh+zjfEhiKCdKZ2utxIAbysOZBwpKC+FAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIV0RRGugMER9XpSyFHhnh+zjfEhiKCdKZ2utxIAbysOZMWPUg/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                   "base64"
                 ],
                 "executable": false,
@@ -120380,20 +120422,6 @@
                 "space": 170
               },
               "pubkey": "DNFfjadn1R3BXGWyxiiSA7i7SLPBaAMkMNTkWMb3wxoF"
-            },
-            {
-              "account": {
-                "data": [
-                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIWR94/XUfLkJRKi/2JA1bDdI0TVkEQOsZqLsFV7kPbvNAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-                  "base64"
-                ],
-                "executable": false,
-                "lamports": 2074080,
-                "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-                "rentEpoch": 18446744073709551615,
-                "space": 170
-              },
-              "pubkey": "DNQym1udYSwqwr692t2YDCeRezxUsS7y5ULZFThbanWF"
             },
             {
               "account": {
@@ -148258,7 +148286,7 @@
             {
               "account": {
                 "data": [
-                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIXrANn1spK0IUrH0De01vBkULlkYA3zcwUrtehPL46aZ8a/SpmKVAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIXrANn1spK0IUrH0De01vBkULlkYA3zcwUrtehPL46aZ7PTNb6rVwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                   "base64"
                 ],
                 "executable": false,
@@ -154316,6 +154344,20 @@
                 "space": 170
               },
               "pubkey": "GujK8Wt3PQLfjpKKc49eHZk1qxA7xTi5K8XMHDJC6G76"
+            },
+            {
+              "account": {
+                "data": [
+                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIWwlhfbm/lfmyrnEPR6gmnm5CtfvWANPkD3Vfhx35+VvAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                  "base64"
+                ],
+                "executable": false,
+                "lamports": 1513840,
+                "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+                "rentEpoch": 18446744073709551615,
+                "space": 170
+              },
+              "pubkey": "Gun6bLji8pXrN5WwvmyMX5UyzRdkDFLHuHVX15sZmYuV"
             },
             {
               "account": {
@@ -161502,7 +161544,7 @@
             {
               "account": {
                 "data": [
-                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIXnQk2QRC4uIUrQJfzEsPUsZaquVslnjMpYCOwyptaR1lrT9IsOGwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIXnQk2QRC4uIUrQJfzEsPUsZaquVslnjMpYCOwyptaR1gEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                   "base64"
                 ],
                 "executable": false,
@@ -161530,7 +161572,7 @@
             {
               "account": {
                 "data": [
-                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIU2YMbHM6zvbBH2KpLCgxCnnWoq7iqWyhGYxA8q42/Mu0594ZqBAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                  "Di7znycrym8qVMUE+VALSWrhI8skr5BA38gWJG6lDIU2YMbHM6zvbBH2KpLCgxCnnWoq7iqWyhGYxA8q42/Mu8JTMJMCBQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                   "base64"
                 ],
                 "executable": false,
@@ -166590,7 +166632,7 @@
         "result": {
           "context": {
             "apiVersion": "4.5.0-rc.1",
-            "slot": 478295896
+            "slot": 478398848
           },
           "value": {
             "data": [
@@ -166749,7 +166791,7 @@
     "2PmbNJy2qPvnr7NES5fqb5dxHikN42GgZVzyqo2noEBT": "477322624937",
     "2Px5YhTQ3LrKxvQYHtYUKReEdMpQ82YV5n44AmBYXBg2": "713903649",
     "2Q5u1hWbHLk6QkikXNxGkmiicZUw1BnCdkudsB2TXmjj": "2500757621155",
-    "2Q8tAc9nrQca3tE9KqhnVc9DiBsDPQyqY24rnbRVYv8E": "118818926664",
+    "2Q8tAc9nrQca3tE9KqhnVc9DiBsDPQyqY24rnbRVYv8E": "120340063155",
     "2QN3mzzuJ5RJKay5GXKYcE9EmNyXjEYaSao6tcUPyBWh": "9037799",
     "2QbrURiSjwqRyAdqfMS6xJz8RHndLuqgR9i1YWbxGwd4": "5582870239",
     "2QfBNK2WDwSLoUQRb1zAnp3KM12N9hQ8q6ApwUMnWW2T": "600592042",
@@ -167432,7 +167474,7 @@
     "4eogGbQyjcPLc8V6umPFRPYripgxhcPuDh6XLhzQ6Kyh": "11434088",
     "4eszyMPEtNExLtYiu2tDLVvLZ4JnB14LmdY6Rc7cM6EX": "1893414720",
     "4etU6jM4Ko1FBC6LixWNJAngAHzNcRWZs1vk7NHKvDgB": "4166454205",
-    "4fGc7BZyGxQLUzpNQ8j4gkHC1U9xDYBoePJ3jo4G7QdQ": "2755672505678",
+    "4fGc7BZyGxQLUzpNQ8j4gkHC1U9xDYBoePJ3jo4G7QdQ": "5508617491394",
     "4fkNEDRpgsDsft7MagHYXNyVcgj93ZjyBbk4otx5sXjr": "320000",
     "4g6DGeULFHJTWfkxN6or1qPzsQ2RK3WsFYQRH18zjQBj": "12300000",
     "4gAKBcEYTaTz6wu6nx2peDDEdqX3x2ojvAqcLpF9zhvM": "3984951488",
@@ -168717,8 +168759,8 @@
     "8p8WnwHXehoAT1uAb3BNoFurAR5fR7xFjG5UB4NsxK6a": "206250000000",
     "8pGrBzdPAED4jhLDq1GGQCBww4UVZmimx3Tu8hxb6MZE": "17070118026781",
     "8pUPSVmhgqoeWy2xTC64arWPbkGY2iwV4nju5m3kLqfD": "10247217999",
-    "8pY1AukbuPgUE3EetyLa59rFLMimJGT94ZzbMEZcQF4w": "199861",
-    "8psNvWTrdNTiVRNzAgsou9kETXNJm2SXZyaKuJraVRtf": "572021811484",
+    "8pY1AukbuPgUE3EetyLa59rFLMimJGT94ZzbMEZcQF4w": "212633",
+    "8psNvWTrdNTiVRNzAgsou9kETXNJm2SXZyaKuJraVRtf": "824890789829",
     "8q61T4sJ95Drra39M4Eeu1cd5qq9KtHKibAZD6sqPH73": "6367000000",
     "8qG2kB3obqcB1Ce4tf9KE4Z1Yig2NsPHofFgf7oHfzUS": "2566986671749",
     "8qHyVKrppn1ttNhc6J734YosNu7UdM4bxwBLUKKaC3kG": "4166454205",
@@ -169135,7 +169177,7 @@
     "AAXnZEdGC6uFGi2dDXUf8NG48ghp42fs1MFmCEGe9cew": "870259593",
     "AAXz2wCBPi8PmTGXmScqZG2vQgry84AT5PbcnjoWWmpo": "15140377974",
     "AAhcgdBZc6ZeffW6aar7ME4oFn7Y1yaR7qQReEHSiMCA": "248244297286",
-    "AAvjija1UTcVCHh1hF62YPWroHjEcY55UGnn4etbpvpo": "110031781701047",
+    "AAvjija1UTcVCHh1hF62YPWroHjEcY55UGnn4etbpvpo": "109254081701047",
     "AB4phcS8FcSGMrrxWpbEmhDwfXGctz5Kc57XCq7BNiWF": "4640678527",
     "ABDCMCvM28oeDfzXkjeGK6kCxqTP8NLcW2LdAskuxeND": "309972392",
     "ABS8RuGVNU5Yp7TnsHqS6w1DAUUnk1pcRM47rTQaf7KK": "3626880000",
@@ -169324,7 +169366,7 @@
     "AiCDEoUXDatqBvThiyjnjDFJM2yfRUacThsTyEchr7Y1": "1045588443",
     "AiPJd3mZr2F3w6e5JW3fmwcSbRGJBhjdF6J1Zw1w6TuZ": "1000000000",
     "AiZ6VuKw5Pk3BLcfp3tYqDGkGsr1wpQdwzfbxGoa6Xim": "1370819819175",
-    "AiesFKjW47NqUT1UHNZcnjL5GyC6SCmkeyUjXJLpVKYU": "5038850895726",
+    "AiesFKjW47NqUT1UHNZcnjL5GyC6SCmkeyUjXJLpVKYU": "869957989796",
     "AigzbhaLWfwQit45qjoqkVYtTrdSsdfQDB2fo3hGFrwS": "539639709",
     "AjNp2gP39Y2SuRi8WDbdJYeZJEhQHgGhQg4AQRDjBowD": "7242795",
     "AjT852NsaAhxdba68fgMYd4SLTtaZEKwnVTTQeNVkwYT": "480399425",
@@ -170197,7 +170239,7 @@
     "DUZeRN6fpJKjVKMtiidk3Xf34kA8J41yjtktaXs3Y3ei": "12730181",
     "DV1u4LPGExvNTqAMZfAwLJTgYkARqhQEXgN1DSMxzouT": "5241521173",
     "DVVWXkWLio5MRGeopBMhGayEDJkPecz8T2Q8LxzEsEos": "508442608960000",
-    "DVYeR2Mk9h3SHd51ubHVbNJ7U8m7BPHHVwCLDGPsgiUC": "1468569704925842",
+    "DVYeR2Mk9h3SHd51ubHVbNJ7U8m7BPHHVwCLDGPsgiUC": "1465147607225842",
     "DVjhjiN6ham71zma2z65XynCj9SmahiVL6LaX2VGwSve": "740000866435",
     "DVmEWzChjmhmmHFTLqAWfEkq1re24dEAJtLPCYAyd5JV": "94844188",
     "DVu4FyhjtTTRH8JL7WpRyQTXT5XpAsUpXWaB8Sq2DCYZ": "3626880000",
@@ -171175,7 +171217,7 @@
     "GZdgQGrep2Sah6e79XdSm7uxxHFLnsNUGbyr4pynVXpc": "7096027088",
     "GZfDCv4PMxnqjiWfW57k9GQyhQvRW2EfsXKZ1BtC7PeF": "1700000000",
     "GZgygP8dFSSjVqye89S6RVQJDK29FykhVX691tB4njcK": "2083936730",
-    "GZjpNyTYrJ2SiUeHJbC2yarB6KV5NFtBNKWM126Ty85s": "29749291570010",
+    "GZjpNyTYrJ2SiUeHJbC2yarB6KV5NFtBNKWM126Ty85s": "1",
     "GZvZQ8Wy7wjQkAfeE1wcxTFJFbsroDCQo6aoLg44DbKC": "4166658597",
     "Ga8H1ScGrsS1QnpNx7jZRQyqUdiA78vghXfeHdUrRjX": "8139456977",
     "GaCmqzkvASp783oFM7SD3MS2ES5ZMzX2v1GRmNfzpV19": "82695",
@@ -171240,7 +171282,7 @@
     "GoF2A2soJXgdMzu7cAm4hs1mM5pADLa1Q31iEHjQiygb": "10144178788",
     "GoWX4socdPHQqdnBtVTwxFRgZLjhxDtJayhbqjLse1Pd": "5635000000",
     "GoqqEwmuz2j1yskCgiEA3x7oG1Fepk3d1JpAvq36NsdJ": "109430188",
-    "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL": "384062773342268",
+    "GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL": "395516364664559",
     "GpWFeDwLcBDTtgiT9idzPFYbRFuCYBx5djCjKRLaJce5": "11200000000",
     "GqNXzNascT6BZQ3JB8xR4kfTBoAVEzsnFYgFuCrVhwxr": "4587724139082",
     "GqVLSYAS7Jgoiti5xNQvwQxm517vyRwAKyvrBbLJf4pp": "152208045306",
@@ -171650,7 +171692,7 @@
     "J3ABW43nGVrY9jv3imVn79axjUyLErjRZUKCqwjAdXQr": "500000000",
     "J3AhmRk2S78QR8aZsdmoMrPReVbVoYYhY7VqNg59vLNv": "315186910013285",
     "J3bgppfoQn8ryVaSiR6ePMWVDZ1NjSioALwz8L2SngqE": "4166386407",
-    "J3cdRYTeQAnZUhYRcVpk9abqEuRWTrtxb5fUbgh2aADn": "928768594466082",
+    "J3cdRYTeQAnZUhYRcVpk9abqEuRWTrtxb5fUbgh2aADn": "952425650206406",
     "J3wPET5hbvUZ4kcau1cV9KxobQDUQ9rVoHttobj9nXwD": "980494974325",
     "J4cmiJss5mjN1B6ZGbEXRYvttzwxAgACbN7G7HjHnWb9": "149144483",
     "J4jNbm6ZZr6VkYcuN2NQsLgKwuj7XzQhPXvP4cnpYMV6": "37200000",
@@ -171916,18 +171958,18 @@
   },
   "receipt": {
     "account_balance_sum_raw": "126600925951612345",
-    "block_time_utc": "2026-12-06T19:15:03Z",
-    "capture_sha256": "85da1ab76cf1dd70032e642241901ecebf4fc33021af0d75bd5e8b4f76b7631d",
+    "block_time_utc": "2026-12-07T01:20:55Z",
+    "capture_sha256": "070c774599cb88ce52a5017052e88f15b27e433a0871bb8ef46774869d95425b",
     "decimals": 8,
     "kind": "same_slot_finalized_full_accounts",
     "mint": "xNETbUB7cRb3AAu2pNG2pUwQcJ2BHcktfvSB8x1Pq6L",
     "mint_conservation_residual_raw": "0",
     "mint_supply_raw": "126600925951612345",
-    "owners_sha256": "f38a5b61f5a74d634eb79201f313c22aad319f70ad4d530360d1b4bd6ddd0a92",
+    "owners_sha256": "ec8a06725aa9d12966e6bef9ef77f74c070edd8677e8ddd70e85346e47f7f2e3",
     "positive_owner_count": 5304,
     "same_bank_verified": true,
-    "slot": 478295896,
-    "token_account_count": 11889,
+    "slot": 478398848,
+    "token_account_count": 11888,
     "token_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
   },
   "schema_version": 1

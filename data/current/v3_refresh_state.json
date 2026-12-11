@@ -19803,6 +19803,15 @@
       "key": "holders",
       "query_id": 8895092,
       "query_parameters": {}
+    },
+    "01M9HD9ZAHE8PDJRJ72JFBSCCT": {
+      "accepted_at_utc": "2026-12-11T02:01:11Z",
+      "effect": "bbb_trade_union",
+      "key": "bbb_dex",
+      "query_id": 8894132,
+      "query_parameters": {
+        "lookback_hours": 26
+      }
     }
   },
   "cost_breakers": {
@@ -39047,17 +39056,24 @@
     },
     {
       "cancellation_requested_at_utc": null,
+      "estimated_export_credits": 0.0,
       "execution_cost_credits": 0.049205883,
       "execution_ended_at": "2026-12-11T02:00:59.509228651Z",
       "execution_id": "01M9HD9ZAHE8PDJRJ72JFBSCCT",
       "execution_started_at": "2026-12-11T02:00:55.677660549Z",
+      "export_attempt_id": "legacy_export:exec:01M9HD9ZAHE8PDJRJ72JFBSCCT:d0b2805db67a4c2ab17dce593b07d8af331d2b165ef2ed8f7e76e866434d3e95:0",
+      "export_points": 0,
+      "export_wire_bytes": 0,
       "financial_attempt_id": "65e7c02c3f2746c8802d497ea8c967f9",
+      "financial_history_id": "d0b2805db67a4c2ab17dce593b07d8af331d2b165ef2ed8f7e76e866434d3e95:0",
       "key": "bbb_dex",
       "performance": "medium",
       "query_id": 8894132,
       "query_parameters": {
         "lookback_hours": 26
       },
+      "result_bytes": 0,
+      "result_row_count": 0,
       "shape_version": null,
       "state": "QUERY_STATE_COMPLETED",
       "submitted_at_utc": "2026-12-11T02:00:47.250128Z"
@@ -77824,6 +77840,15 @@
         "kind": "export",
         "liability_id": "legacy_export:exec:01M9FHFA3W4XCM4SFCS941ZCAR:042dd7867709442cdcc586bd73aa984a176a28c02a19abd120231dc3c71a7584:0"
       },
+      "legacy_export:exec:01M9HD9ZAHE8PDJRJ72JFBSCCT:d0b2805db67a4c2ab17dce593b07d8af331d2b165ef2ed8f7e76e866434d3e95:0": {
+        "basis": "metered_legacy",
+        "cost_credits": 0.0,
+        "execution_id": "01M9HD9ZAHE8PDJRJ72JFBSCCT",
+        "financial_history_id": "d0b2805db67a4c2ab17dce593b07d8af331d2b165ef2ed8f7e76e866434d3e95:0",
+        "incurred_at_utc": null,
+        "kind": "export",
+        "liability_id": "legacy_export:exec:01M9HD9ZAHE8PDJRJ72JFBSCCT:d0b2805db67a4c2ab17dce593b07d8af331d2b165ef2ed8f7e76e866434d3e95:0"
+      },
       "legacy_unmetered_export:approved_repair_20261014": {
         "authorization_context": "5-credit whole-operation estimate; NOT an observed export charge or pre-HTTP reservation",
         "basis": "forensic_record_of_one_completed_unmetered_official_MCP_retrieval",
@@ -82367,12 +82392,11 @@
     }
   ],
   "operational_incidents": {
-    "bbb_dex": "inc-d8ae046d3bcfc492",
+    "bbb_dex": "inc-c825f5697fbcb9bf",
     "burns": "inc-165456761256dcbf",
     "commercial": "inc-23ab83465e81d12a",
     "current": "inc-1e78b1f330464b8c",
     "devices": "inc-a613bd8f6df2c04e",
-    "market": "inc-bc01396d00f03df4",
     "network": "inc-bd27c90a383d360b",
     "offload": "inc-5d107969d74399d1",
     "pools": "inc-2a05dc1712aa4fd1",
@@ -82439,1696 +82463,6 @@
         "query_id": 8894038,
         "state": "QUERY_STATE_FAILED",
         "submitted_at": "2026-10-19T21:37:12.559921Z"
-      },
-      "timeout_seconds": 360
-    },
-    "bbb_dex": {
-      "billing": {
-        "credits_used": 53.866,
-        "forecast": {
-          "entries": [
-            {
-              "estimate_evidence": {
-                "aging": {
-                  "applied": true,
-                  "free_hours": 168.0,
-                  "margin_fraction": 0.5,
-                  "max_age_hours": 720.0,
-                  "max_factor": 1.4997826735215378
-                },
-                "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.3140720657230769,
-                "cost_min_credits": 0.015911765,
-                "cost_observed_max_credits": 6.478088237,
-                "full_evidence_sha256": "302f1661138fcf1a184b6c8ec2318845ce58382efbfe8dfc0d5940da3c768200",
-                "identity": {
-                  "engine": "medium",
-                  "parameters": "{\"lookback_hours\":6}",
-                  "query_id": "8894037",
-                  "shape_version": null
-                },
-                "lookback_scaling": {
-                  "applied": true,
-                  "domain_max_hours": 48.0,
-                  "formula": "max(1, requested_hours / sample_hours)",
-                  "requested_lookback_hours": 6.0,
-                  "sample_lookback_hours": {
-                    "all_values_sha256": "3e7a52de494bcf47038a679f9fda5f3e6ea5e7542f90928d0457240ec33d6b78",
-                    "count": 65,
-                    "witnesses": [
-                      8.0,
-                      12.0,
-                      12.0,
-                      11.0,
-                      13.0,
-                      13.0,
-                      11.0,
-                      13.0
-                    ]
-                  },
-                  "scaling_factors": {
-                    "all_values_sha256": "7be352f8895df5e07c0bb57a95352eadaddb0b9c344397ea65044dd124e8424b",
-                    "count": 65,
-                    "witnesses": [
-                      1.0,
-                      1.0,
-                      1.0,
-                      1.0,
-                      1.0,
-                      1.0,
-                      1.0,
-                      1.0
-                    ]
-                  }
-                },
-                "method": "lookback_transfer_scaled_empirical_envelope_mean_plus_3sigma",
-                "pool_counts": {
-                  "exact_stale": 10,
-                  "exact_undated": 0,
-                  "exact_unknown_cost": 0,
-                  "exact_usable": 0,
-                  "family_blocked": 0,
-                  "family_usable": 0,
-                  "matching_rows": 342,
-                  "transfer_blocked": 267,
-                  "transfer_usable": 65
-                },
-                "pool_summary": {
-                  "deduped_rows": 2663,
-                  "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3676,
-                  "skipped": {}
-                },
-                "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
-                "requested_day_offset_days": null,
-                "requested_lookback_hours": 6.0,
-                "sample_ages_hours": {
-                  "all_values_sha256": "3851997843968d38aa69c4040cbd797c07cd3039597e83d83eac104032970b35",
-                  "count": 65,
-                  "witnesses": [
-                    719.7600715677778,
-                    712.3900091372223,
-                    704.5437289883333,
-                    698.2952548244444,
-                    279.76482752361113,
-                    271.2187822641667,
-                    265.0647707361111,
-                    256.1979251869445
-                  ]
-                },
-                "sample_execution_ids": {
-                  "all_values_sha256": "84ae636c8f2a8b4c167f7f0cdcb7a2163237ef1d0739ecda29edcf55292bfee2",
-                  "count": 65,
-                  "witnesses": [
-                    "01M746611Y2MEZJNVGHY9XP2KD",
-                    "01M74ZFW463C3VA1XXC0QTRAAV",
-                    "01M75TDSFS763A6YMTJVS9E450",
-                    "01M76FWF0212M5ZST3W5Q4K2EK",
-                    "01M8KCSC4GRXZP8TYW8ZN6921C",
-                    "01M8MA4G2W55FT0ASP4F2BXRCB",
-                    "01M8MZ8HENY1VS4SSBX9VC1NYQ",
-                    "01M8NXPG8HZ201VQHGD8RQ9RF3"
-                  ]
-                },
-                "sample_parameters": {
-                  "all_values_sha256": "85c103460e7aaf04fe0faed3090884e2c5e80dd31fa03712b32535a28d264630",
-                  "count": 65,
-                  "witnesses": [
-                    "{\"lookback_hours\":8}",
-                    "{\"lookback_hours\":12}",
-                    "{\"lookback_hours\":12}",
-                    "{\"lookback_hours\":11}",
-                    "{\"lookback_hours\":13}",
-                    "{\"lookback_hours\":13}",
-                    "{\"lookback_hours\":11}",
-                    "{\"lookback_hours\":13}"
-                  ]
-                },
-                "sample_sources": {
-                  "all_values_sha256": "69bd1be10091a6c69820992ceb1ccc246507459895772b79c5abc9787c8fc2b4",
-                  "count": 65,
-                  "witnesses": [
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ]
-                  ]
-                }
-              },
-              "expected_compute_credits": 0.3140720657230769,
-              "expected_export_credits": 0.32737286821705425,
-              "key": "xnet_transfers",
-              "runs": 287,
-              "total_credits": 184.09469604081764
-            },
-            {
-              "estimate_evidence": {
-                "aging": {
-                  "applied": true,
-                  "free_hours": 168.0,
-                  "margin_fraction": 0.5,
-                  "max_age_hours": 720.0,
-                  "max_factor": 1.499768995452647
-                },
-                "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.1335065365,
-                "cost_min_credits": 0.028735295,
-                "cost_observed_max_credits": 1.480617648,
-                "full_evidence_sha256": "f8669af1e2bbbef72f722712f33652707f55ccae287bd4ca4657f202aa1d031a",
-                "identity": {
-                  "engine": "medium",
-                  "parameters": "{\"lookback_hours\":26}",
-                  "query_id": "8894132",
-                  "shape_version": null
-                },
-                "lookback_scaling": null,
-                "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
-                "pool_counts": {
-                  "exact_stale": 18,
-                  "exact_undated": 0,
-                  "exact_unknown_cost": 0,
-                  "exact_usable": 18,
-                  "family_blocked": 0,
-                  "family_usable": 0,
-                  "matching_rows": 57,
-                  "transfer_blocked": 9,
-                  "transfer_usable": 12
-                },
-                "pool_summary": {
-                  "deduped_rows": 2663,
-                  "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3676,
-                  "skipped": {}
-                },
-                "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
-                "requested_day_offset_days": null,
-                "requested_lookback_hours": 26.0,
-                "sample_ages_hours": {
-                  "all_values_sha256": "79f0a7c366cca682fe4b7d97c736c888fcd788e8ee70253ae33c890bdaf79f3b",
-                  "count": 18,
-                  "witnesses": [
-                    719.7449709797222,
-                    672.1960890022222,
-                    647.4706824769445,
-                    595.7664140597223,
-                    141.28691027138888,
-                    119.16118639333334,
-                    96.65260365638889,
-                    44.38042635972222
-                  ]
-                },
-                "sample_execution_ids": {
-                  "all_values_sha256": "fb29fb6d5f33990f8f7fc1e3629f1147ad06aa1ed5f33ea018e9d388d9dde24d",
-                  "count": 18,
-                  "witnesses": [
-                    "01M7467XN28GTG8ZW6RXWYV4Z7",
-                    "01M799FRJHRRY4QJAMESP2Y1ZX",
-                    "01M7BYC6T1B3EQEPQWZDGHQ2TC",
-                    "01M7HFWM3PHZX3FX53TM4FCQEZ",
-                    "01M92878AKPH0SKVZ1DBD0TAWZ",
-                    "01M94M5ZJ3NTS7Z15M0MY983TY",
-                    "01M971EYF9ZH44KB95VBVPBXD5",
-                    "01M9CMXQNW4237TJB97J29CYNG"
-                  ]
-                },
-                "sample_parameters": {
-                  "all_values_sha256": "4d8cdf8747222714d7054b227c282a761f8a462eb220879f10951432ef9c86a7",
-                  "count": 18,
-                  "witnesses": [
-                    "{\"lookback_hours\":26}",
-                    "{\"lookback_hours\":26}",
-                    "{\"lookback_hours\":26}",
-                    "{\"lookback_hours\":26}",
-                    "{\"lookback_hours\":26}",
-                    "{\"lookback_hours\":26}",
-                    "{\"lookback_hours\":26}",
-                    "{\"lookback_hours\":26}"
-                  ]
-                },
-                "sample_sources": {
-                  "all_values_sha256": "8c7020e280dcb3e0d1f6aa2b1f15361f8ff00e23c1ea20364fcd0eb40b1b1104",
-                  "count": 18,
-                  "witnesses": [
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ]
-                  ]
-                }
-              },
-              "expected_compute_credits": 0.1335065365,
-              "expected_export_credits": 0.018726511627906978,
-              "key": "bbb_dex",
-              "runs": 24,
-              "total_credits": 3.6535931550697676
-            },
-            {
-              "estimate_evidence": {
-                "aging": {
-                  "applied": true,
-                  "free_hours": 168.0,
-                  "margin_fraction": 0.5,
-                  "max_age_hours": 720.0,
-                  "max_factor": 1.4997442916201187
-                },
-                "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.3523129680123457,
-                "cost_min_credits": 0.048411649,
-                "cost_observed_max_credits": 6.598882353,
-                "full_evidence_sha256": "d1428ce9464059cf2e71dc0976165b5cbab070c4e1e454afdb3d3246deb791c0",
-                "identity": {
-                  "engine": "medium",
-                  "parameters": "",
-                  "query_id": "8894185",
-                  "shape_version": null
-                },
-                "lookback_scaling": null,
-                "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
-                "pool_counts": {
-                  "exact_stale": 440,
-                  "exact_undated": 0,
-                  "exact_unknown_cost": 0,
-                  "exact_usable": 81,
-                  "family_blocked": 0,
-                  "family_usable": 0,
-                  "matching_rows": 521,
-                  "transfer_blocked": 0,
-                  "transfer_usable": 0
-                },
-                "pool_summary": {
-                  "deduped_rows": 2663,
-                  "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3676,
-                  "skipped": {}
-                },
-                "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
-                "requested_day_offset_days": null,
-                "requested_lookback_hours": null,
-                "sample_ages_hours": {
-                  "all_values_sha256": "aaac2df3fea089b7024b08cd625ead738f95d67a49b01e82d5d85663312fc140",
-                  "count": 81,
-                  "witnesses": [
-                    719.7176979486111,
-                    712.36326937,
-                    704.5167702691667,
-                    698.2705518519446,
-                    65.25071337722223,
-                    52.915302922777784,
-                    44.319197458888894,
-                    30.502596845
-                  ]
-                },
-                "sample_execution_ids": {
-                  "all_values_sha256": "e2c763f1fe4a25db5e4ec006d56251d307164144d8de9fcc628f8ddb32b1b61c",
-                  "count": 81,
-                  "witnesses": [
-                    "01M746AYAFVK8VQ0Q6DBNF2ENC",
-                    "01M74ZJXSP3TMM3KQ1X19J8151",
-                    "01M75TGZXPH8Z3KE1T2Q6ZTDA1",
-                    "01M76FZ4TGXDK9ME1AK9QTVYFN",
-                    "01M9AD8TV5J9X1RVY4V78880PF",
-                    "01M9BQM28QZ984GZMDYPXZWAXD",
-                    "01M9CN30WPQ23QSX3EDQH0Y1ET",
-                    "01M9E4JD85KA8SKMQJXE2M8CVH"
-                  ]
-                },
-                "sample_parameters": {
-                  "all_values_sha256": "89ca6be945360003177fe14b62b80783a4fc311c146712592ece04e903efaed0",
-                  "count": 81,
-                  "witnesses": [
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                "sample_sources": {
-                  "all_values_sha256": "8af1c4ee3048d5b8508ad0f7cd4e549dd47cb60b4438438252dda6d10c3e6c52",
-                  "count": 81,
-                  "witnesses": [
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ]
-                  ]
-                }
-              },
-              "expected_compute_credits": 0.3523129680123457,
-              "expected_export_credits": 0.0,
-              "key": "current",
-              "runs": 574,
-              "total_credits": 202.2276436390864
-            },
-            {
-              "estimate_evidence": {
-                "aging": {
-                  "applied": true,
-                  "free_hours": 168.0,
-                  "margin_fraction": 0.5,
-                  "max_age_hours": 720.0,
-                  "max_factor": 1.4997595531962058
-                },
-                "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.127005371525641,
-                "cost_min_credits": 0.089892346,
-                "cost_observed_max_credits": 0.253193063,
-                "full_evidence_sha256": "9c102f970ef2c8332d898ce8826eaea0a49627c4ce9f86f0d69d3e1929fb0e82",
-                "identity": {
-                  "engine": "medium",
-                  "parameters": "",
-                  "query_id": "8895090",
-                  "shape_version": null
-                },
-                "lookback_scaling": null,
-                "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
-                "pool_counts": {
-                  "exact_stale": 294,
-                  "exact_undated": 0,
-                  "exact_unknown_cost": 0,
-                  "exact_usable": 78,
-                  "family_blocked": 0,
-                  "family_usable": 0,
-                  "matching_rows": 372,
-                  "transfer_blocked": 0,
-                  "transfer_usable": 0
-                },
-                "pool_summary": {
-                  "deduped_rows": 2663,
-                  "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3676,
-                  "skipped": {}
-                },
-                "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
-                "requested_day_offset_days": null,
-                "requested_lookback_hours": null,
-                "sample_ages_hours": {
-                  "all_values_sha256": "badbe49d7de18f3fcdfd755c921dbfc29a395d1d35edd42ca365f9c48895adcc",
-                  "count": 78,
-                  "witnesses": [
-                    719.7345467286111,
-                    712.3554366455555,
-                    704.5087472,
-                    698.2637043652778,
-                    65.24139433666667,
-                    44.37107680888889,
-                    30.54752177888889,
-                    17.407203115833333
-                  ]
-                },
-                "sample_execution_ids": {
-                  "all_values_sha256": "74281a0b70062bc333fe0d61bcf8dd0d068e56c0a2e65d9d7b49200e4b14a3d5",
-                  "count": 78,
-                  "witnesses": [
-                    "01M74695CA22NC5B9GNE9RTQ6V",
-                    "01M74ZKVHYYWWKHM774GZQB8SG",
-                    "01M75THXF9YEDFWKXWZ6TJKS8T",
-                    "01M76G00T8A9CE62M520WK47CK",
-                    "01M9AD9XPJ5QRXDNC5RBG1SVHP",
-                    "01M9CMYSYCH3J64RVZJN4KECJS",
-                    "01M9E4DGJQX8B0E5MK9CP5ZFT7",
-                    "01M9FHH4R5287WABGSPZSZKQ71"
-                  ]
-                },
-                "sample_parameters": {
-                  "all_values_sha256": "b6f7cc7eed8ac4d85f824a8ef6ee885aba22a8edc220d291421663d9f5dc50cd",
-                  "count": 78,
-                  "witnesses": [
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                "sample_sources": {
-                  "all_values_sha256": "c406223dd790e913f0c70436ceed84f0c4fc9f656d4d3b9add28862af37dbb0a",
-                  "count": 78,
-                  "witnesses": [
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ]
-                  ]
-                }
-              },
-              "expected_compute_credits": 0.127005371525641,
-              "expected_export_credits": 0.0,
-              "key": "burns",
-              "runs": 287,
-              "total_credits": 36.45054162785897
-            },
-            {
-              "estimate_evidence": {
-                "aging": {
-                  "applied": true,
-                  "free_hours": 168.0,
-                  "margin_fraction": 0.5,
-                  "max_age_hours": 720.0,
-                  "max_factor": 1.4997303408164755
-                },
-                "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.11971748034615384,
-                "cost_min_credits": 0.09735981,
-                "cost_observed_max_credits": 0.446581579,
-                "full_evidence_sha256": "73c56ddf6c35f63e583f5239d12de127b70f595f9f959178e9afbac26c0fa97e",
-                "identity": {
-                  "engine": "medium",
-                  "parameters": "",
-                  "query_id": "8895091",
-                  "shape_version": null
-                },
-                "lookback_scaling": null,
-                "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
-                "pool_counts": {
-                  "exact_stale": 293,
-                  "exact_undated": 0,
-                  "exact_unknown_cost": 0,
-                  "exact_usable": 78,
-                  "family_blocked": 0,
-                  "family_usable": 0,
-                  "matching_rows": 371,
-                  "transfer_blocked": 0,
-                  "transfer_usable": 0
-                },
-                "pool_summary": {
-                  "deduped_rows": 2663,
-                  "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3676,
-                  "skipped": {}
-                },
-                "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
-                "requested_day_offset_days": null,
-                "requested_lookback_hours": null,
-                "sample_ages_hours": {
-                  "all_values_sha256": "4296062b9bda20f60f758b3e7fa801f757899804a6d84ed75c2571c1d4207fca",
-                  "count": 78,
-                  "witnesses": [
-                    719.7022962613889,
-                    712.3400241822221,
-                    704.4908097966668,
-                    698.2483192419444,
-                    52.93504733027778,
-                    44.35197097583333,
-                    30.525206483055555,
-                    17.390498674722224
-                  ]
-                },
-                "sample_execution_ids": {
-                  "all_values_sha256": "ad46fbae7d5371ad8e8af6699423207d19bdd1b5574335c05aef2aa91eb6aea8",
-                  "count": 78,
-                  "witnesses": [
-                    "01M746CPTZCHHMP2CW8N06RY5R",
-                    "01M74ZNHT15V1MQRZFS0W2CT19",
-                    "01M75TKWQJPWQZ9RG4Q7MK1RXD",
-                    "01M76G1PZYN4YK87QEMQVJ07W8",
-                    "01M9BQHYF35R3XEA648CKAM5KV",
-                    "01M9CN0XB52EFDWB5DF6ZWDY91",
-                    "01M9E4FZ2QV4MEMME3094HX4E8",
-                    "01M9FHJZP6XGGJQP7WP6VP22KC"
-                  ]
-                },
-                "sample_parameters": {
-                  "all_values_sha256": "b6f7cc7eed8ac4d85f824a8ef6ee885aba22a8edc220d291421663d9f5dc50cd",
-                  "count": 78,
-                  "witnesses": [
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                "sample_sources": {
-                  "all_values_sha256": "c406223dd790e913f0c70436ceed84f0c4fc9f656d4d3b9add28862af37dbb0a",
-                  "count": 78,
-                  "witnesses": [
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ]
-                  ]
-                }
-              },
-              "expected_compute_credits": 0.11971748034615384,
-              "expected_export_credits": 0.0,
-              "key": "tokenomics",
-              "runs": 287,
-              "total_credits": 34.35891685934615
-            },
-            {
-              "estimate_evidence": {
-                "aging": {
-                  "applied": true,
-                  "free_hours": 168.0,
-                  "margin_fraction": 0.5,
-                  "max_age_hours": 720.0,
-                  "max_factor": 1.4997522932329408
-                },
-                "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.11142138919512196,
-                "cost_min_credits": 0.087761723,
-                "cost_observed_max_credits": 0.182560767,
-                "full_evidence_sha256": "a5e1768b328da90c180855d3800baa9fb13fa9bc65c85f4a3394abbd51ef158a",
-                "identity": {
-                  "engine": "medium",
-                  "parameters": "",
-                  "query_id": "8895092",
-                  "shape_version": null
-                },
-                "lookback_scaling": null,
-                "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
-                "pool_counts": {
-                  "exact_stale": 305,
-                  "exact_undated": 0,
-                  "exact_unknown_cost": 0,
-                  "exact_usable": 82,
-                  "family_blocked": 0,
-                  "family_usable": 0,
-                  "matching_rows": 387,
-                  "transfer_blocked": 0,
-                  "transfer_usable": 0
-                },
-                "pool_summary": {
-                  "deduped_rows": 2663,
-                  "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3676,
-                  "skipped": {}
-                },
-                "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
-                "requested_day_offset_days": null,
-                "requested_lookback_hours": null,
-                "sample_ages_hours": {
-                  "all_values_sha256": "8467ec87aab99e14bdf8978d2b454edf7713837ed48c8113e975e32d0ad60682",
-                  "count": 82,
-                  "witnesses": [
-                    719.7265317291667,
-                    712.3725115083334,
-                    704.5256743130556,
-                    698.2795249766666,
-                    52.925379705,
-                    44.34242259472222,
-                    30.51445724472222,
-                    17.382079645
-                  ]
-                },
-                "sample_execution_ids": {
-                  "all_values_sha256": "52355844c3655d38ed2031c11c6701341f967a7ad819953160366d5e4be604ad",
-                  "count": 82,
-                  "witnesses": [
-                    "01M746A1Q3GBRH49EABBHVRH3J",
-                    "01M74ZHZNHZ7QK8ANASS0TY3YD",
-                    "01M75TG24MB6WCA7GGP8PF1N68",
-                    "01M76FY9BF3XRN0PVTFSZPXA8C",
-                    "01M9BQK0F55V2K9KR2S9N9TBYK",
-                    "01M9CN1YTAFGF6XPEE10J3N66Z",
-                    "01M9E4H4YKN8FP3S08B2XAXTGC",
-                    "01M9FHKXEJGS0F5R8T4JDSG7M2"
-                  ]
-                },
-                "sample_parameters": {
-                  "all_values_sha256": "671070d952fc6715f52e93a27e45b94ce58b0b361efb8711d448ce9c5a71c135",
-                  "count": 82,
-                  "witnesses": [
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                "sample_sources": {
-                  "all_values_sha256": "c0ae8b8dc0aba1734335b7af7a016a616ee28a099956d4f4728bf4f2680f42c2",
-                  "count": 82,
-                  "witnesses": [
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ]
-                  ]
-                }
-              },
-              "expected_compute_credits": 0.11142138919512196,
-              "expected_export_credits": 0.0,
-              "key": "holders",
-              "runs": 287,
-              "total_credits": 31.977938699000003
-            },
-            {
-              "estimate_evidence": {
-                "aging": {
-                  "applied": true,
-                  "free_hours": 168.0,
-                  "margin_fraction": 0.5,
-                  "max_age_hours": 720.0,
-                  "max_factor": 1.4997377996641001
-                },
-                "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.11173021297402598,
-                "cost_min_credits": 0.097350719,
-                "cost_observed_max_credits": 0.167222489,
-                "full_evidence_sha256": "1b91ff64f64d305c24b470bbe65ca280fb499106770c58ac7e91a3ebfc9d744e",
-                "identity": {
-                  "engine": "medium",
-                  "parameters": "",
-                  "query_id": "8895093",
-                  "shape_version": null
-                },
-                "lookback_scaling": null,
-                "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
-                "pool_counts": {
-                  "exact_stale": 409,
-                  "exact_undated": 0,
-                  "exact_unknown_cost": 0,
-                  "exact_usable": 77,
-                  "family_blocked": 0,
-                  "family_usable": 0,
-                  "matching_rows": 486,
-                  "transfer_blocked": 0,
-                  "transfer_usable": 0
-                },
-                "pool_summary": {
-                  "deduped_rows": 2663,
-                  "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3676,
-                  "skipped": {}
-                },
-                "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
-                "requested_day_offset_days": null,
-                "requested_lookback_hours": null,
-                "sample_ages_hours": {
-                  "all_values_sha256": "f6f4ac1cc4aa2497e174c8fdb404d64a0bcc4ca5c9936e721c553897e61f3b7c",
-                  "count": 77,
-                  "witnesses": [
-                    719.7105308291666,
-                    712.3477217108333,
-                    704.4994167858333,
-                    698.2558833538889,
-                    52.94490441166666,
-                    44.36148089305556,
-                    30.5364171625,
-                    17.398974004166668
-                  ]
-                },
-                "sample_execution_ids": {
-                  "all_values_sha256": "46e0617a7d79a1ddbf62a2839b614d5af54b1549b9e557fbf4e5fc4b9cb70b70",
-                  "count": 77,
-                  "witnesses": [
-                    "01M746BSWDV0ZRXHWSNJVHF1WC",
-                    "01M74ZMPRKSTE7RQMTYGEV06GM",
-                    "01M75TJYGNXZXF93VY61RX1VMB",
-                    "01M76G0WGB1XZJBZ78JGCJ0DFP",
-                    "01M9BQGVT2SY4RAQ5N1EN3Z5FT",
-                    "01M9CMZVW6B6B23YZRAMVAJY3Q",
-                    "01M9E4EQRG0SMR7WXEH205CMM5",
-                    "01M9FHJ235MHMQND3BX8FDF0KE"
-                  ]
-                },
-                "sample_parameters": {
-                  "all_values_sha256": "afa840978fa8ae3c9c5c78efa7e126e926482e4f5581a39d035e935f47ace9bb",
-                  "count": 77,
-                  "witnesses": [
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                "sample_sources": {
-                  "all_values_sha256": "1ea912f0fe76877043d26a2342576a4d6a4f70279d74c28cdeefe84c497d9d88",
-                  "count": 77,
-                  "witnesses": [
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ]
-                  ]
-                }
-              },
-              "expected_compute_credits": 0.11173021297402598,
-              "expected_export_credits": 0.0,
-              "key": "pools",
-              "runs": 574,
-              "total_credits": 64.13314224709092
-            },
-            {
-              "estimate_evidence": {
-                "aging": {
-                  "applied": true,
-                  "free_hours": 168.0,
-                  "margin_fraction": 0.5,
-                  "max_age_hours": 720.0,
-                  "max_factor": 1.4680999826650565
-                },
-                "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.1182264705,
-                "cost_min_credits": 0.101099761,
-                "cost_observed_max_credits": 0.226736125,
-                "full_evidence_sha256": "32255a035b47a9ebe05e38ea5f1a3fa545102c075d411c7185662e530182a610",
-                "identity": {
-                  "engine": "medium",
-                  "parameters": "",
-                  "query_id": "8895088",
-                  "shape_version": null
-                },
-                "lookback_scaling": null,
-                "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
-                "pool_counts": {
-                  "exact_stale": 21,
-                  "exact_undated": 0,
-                  "exact_unknown_cost": 0,
-                  "exact_usable": 14,
-                  "family_blocked": 0,
-                  "family_usable": 0,
-                  "matching_rows": 35,
-                  "transfer_blocked": 0,
-                  "transfer_usable": 0
-                },
-                "pool_summary": {
-                  "deduped_rows": 2663,
-                  "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3676,
-                  "skipped": {}
-                },
-                "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
-                "requested_day_offset_days": null,
-                "requested_lookback_hours": null,
-                "sample_ages_hours": {
-                  "all_values_sha256": "02eef2809b48621c3d8229504f39753ace015e67350e0451af98e2f4b0e86935",
-                  "count": 14,
-                  "witnesses": [
-                    684.7823808622222,
-                    634.0717170480556,
-                    602.0095086102777,
-                    553.9303675844444,
-                    208.43993269944443,
-                    153.43840193805556,
-                    102.70126815444443,
-                    52.95469118277777
-                  ]
-                },
-                "sample_execution_ids": {
-                  "all_values_sha256": "a62ebd8b06feaac82be25b04a17320c33d5346bec6542b92f6df750693830406",
-                  "count": 14,
-                  "witnesses": [
-                    "01M77Y94AJZ0Y4EE2BHTT7VW6R",
-                    "01M7DCCBZBSNCAQ9BYKQN38PQC",
-                    "01M7GTETQ510PSKEZDVQZQ0RCA",
-                    "01M7NZGYY8Y5P8W20MSP5FHJ9M",
-                    "01M8V1NNKQ0D22H6JYNACF2FNW",
-                    "01M90YGAG4Z8T0SJZZVX2XHJ4E",
-                    "01M96CPF3N25P6BWYZTPA7PZH7",
-                    "01M9BQFS3T7N7HJTPKK8MBRTNR"
-                  ]
-                },
-                "sample_parameters": {
-                  "all_values_sha256": "3cab864f433db5e2b6ee761624dbde9a32dc8271a9d8283954e329449b695ea3",
-                  "count": 14,
-                  "witnesses": [
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                "sample_sources": {
-                  "all_values_sha256": "621d110f3e1ea6a66eee9bb0bbfb491f02045a0c93a5bc725b683e5220b4f97e",
-                  "count": 14,
-                  "witnesses": [
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ]
-                  ]
-                }
-              },
-              "expected_compute_credits": 0.1182264705,
-              "expected_export_credits": 0.0,
-              "key": "network",
-              "runs": 24,
-              "total_credits": 2.837435292
-            },
-            {
-              "estimate_evidence": {
-                "aging": {
-                  "applied": true,
-                  "free_hours": 168.0,
-                  "margin_fraction": 0.5,
-                  "max_age_hours": 720.0,
-                  "max_factor": 1.4610671792544787
-                },
-                "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.17779210772727272,
-                "cost_min_credits": 0.039217295,
-                "cost_observed_max_credits": 0.471941177,
-                "full_evidence_sha256": "ba5ffa14749a7f8788c532eb2ed716b24694fd93d64f049ae38e668db2333d42",
-                "identity": {
-                  "engine": "medium",
-                  "parameters": "",
-                  "query_id": "8895089",
-                  "shape_version": null
-                },
-                "lookback_scaling": null,
-                "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
-                "pool_counts": {
-                  "exact_stale": 23,
-                  "exact_undated": 0,
-                  "exact_unknown_cost": 0,
-                  "exact_usable": 11,
-                  "family_blocked": 0,
-                  "family_usable": 0,
-                  "matching_rows": 34,
-                  "transfer_blocked": 0,
-                  "transfer_usable": 0
-                },
-                "pool_summary": {
-                  "deduped_rows": 2663,
-                  "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3676,
-                  "skipped": {}
-                },
-                "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
-                "requested_day_offset_days": null,
-                "requested_lookback_hours": null,
-                "sample_ages_hours": {
-                  "all_values_sha256": "0299e4effb819e3ad45ea90916cacdf9d7b7e2010af87288832d2f693f992ffa",
-                  "count": 11,
-                  "witnesses": [
-                    677.0181658969444,
-                    504.19048934638886,
-                    456.70486799888886,
-                    403.4285157847222,
-                    181.95919279472224,
-                    132.08804823,
-                    74.15441884166667,
-                    17.4151781375
-                  ]
-                },
-                "sample_execution_ids": {
-                  "all_values_sha256": "988863c33c257405b9e7e3630debf3f6f7f5dd244e85b20aced5013a7a5b040e",
-                  "count": 11,
-                  "witnesses": [
-                    "01M78RY48AT8E2Q6HQ3KAGG4TW",
-                    "01M7VA9GHY8M9C58ZFSJ3XM6Q2",
-                    "01M80DAEWRAXZ523PHWAES2TTJ",
-                    "01M8647HYW9AKVPPT1P4M451HQ",
-                    "01M8XWJPK200WF6H7XCRV3M25C",
-                    "01M937SWZBHXAA1K2E42GBF3P3",
-                    "01M99EPN2TM3CK6NH335T9JN42",
-                    "01M9FHG7FPRB3N6YV1PJ6T734K"
-                  ]
-                },
-                "sample_parameters": {
-                  "all_values_sha256": "b85f3949903367c92cd45f8b630f81a586c80a6cca5ca91fae0a498e6ab3318a",
-                  "count": 11,
-                  "witnesses": [
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                "sample_sources": {
-                  "all_values_sha256": "2ff73bf0ec3b82fbed6d1e7ec1aaafde741b809d95af52a502301aa1b2843001",
-                  "count": 11,
-                  "witnesses": [
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ]
-                  ]
-                }
-              },
-              "expected_compute_credits": 0.17779210772727272,
-              "expected_export_credits": 0.0,
-              "key": "commercial",
-              "runs": 24,
-              "total_credits": 4.267010585454545
-            },
-            {
-              "estimate_evidence": {
-                "aging": {
-                  "applied": true,
-                  "free_hours": 168.0,
-                  "margin_fraction": 0.5,
-                  "max_age_hours": 720.0,
-                  "max_factor": 1.3037153497833636
-                },
-                "calendar_translation": null,
-                "cost_mean_pooled_credits": 7.018970589,
-                "cost_min_credits": 7.018970589,
-                "cost_observed_max_credits": 7.018970589,
-                "full_evidence_sha256": "47a2cd6f56c65ecd7f821bf546d3d73f5a4e7395e47a27c1ae55104591a0830c",
-                "identity": {
-                  "engine": "medium",
-                  "parameters": "{\"lookback_days\":30}",
-                  "query_id": "8893945",
-                  "shape_version": null
-                },
-                "lookback_scaling": null,
-                "method": "exact_identity_single_sample_explicit_margin_single_usable_sample",
-                "pool_counts": {
-                  "exact_stale": 4,
-                  "exact_undated": 0,
-                  "exact_unknown_cost": 0,
-                  "exact_usable": 1,
-                  "family_blocked": 0,
-                  "family_usable": 0,
-                  "matching_rows": 9,
-                  "transfer_blocked": 0,
-                  "transfer_usable": 0
-                },
-                "pool_summary": {
-                  "deduped_rows": 2663,
-                  "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3676,
-                  "skipped": {}
-                },
-                "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
-                "requested_day_offset_days": null,
-                "requested_lookback_hours": null,
-                "sample_ages_hours": [
-                  503.3017461608333
-                ],
-                "sample_execution_ids": [
-                  "01M7VDAR0GY0MBBHR4NK0HY8WE"
-                ],
-                "sample_parameters": [
-                  "{\"lookback_days\":30}"
-                ],
-                "sample_sources": [
-                  [
-                    "execution_history",
-                    "financial_journal"
-                  ]
-                ]
-              },
-              "expected_compute_credits": 7.018970589,
-              "expected_export_credits": 0.07671,
-              "key": "reconciliation_manifest",
-              "runs": 4,
-              "total_credits": 28.382722356000002
-            }
-          ],
-          "expected_credits": 592.3836405017245,
-          "independently_unpriced_domains": []
-        },
-        "guard_credits": 3000.0,
-        "operation_approval": {
-          "approval_ref": "user-standing-autonomy-20261020",
-          "approved_at_utc": "2026-12-11T02:00:43.946844Z",
-          "estimate_evidence": "{\"aging\": {\"applied\": true, \"free_hours\": 168.0, \"margin_fraction\": 0.5, \"max_age_hours\": 720.0, \"max_factor\": 1.499768554322162}, \"calendar_translation\": null, \"cost_mean_pooled_credits\": 0.1335065365, \"cost_min_credits\": 0.028735295, \"cost_observed_max_credits\": 1.480617648, \"full_evidence_sha256\": \"a89a65ffbd5da83d80d7d02332c083130c6872bac05764755eb49e97c1de3bad\", \"identity\": {\"engine\": \"medium\", \"parameters\": \"{\\\"lookback_hours\\\":26}\", \"query_id\": \"8894132\", \"shape_version\": null}, \"lookback_scaling\": null, \"method\": \"exact_identity_empirical_envelope_mean_plus_3sigma\", \"pool_counts\": {\"exact_stale\": 18, \"exact_undated\": 0, \"exact_unknown_cost\": 0, \"exact_usable\": 18, \"family_blocked\": 0, \"family_usable\": 0, \"matching_rows\": 57, \"transfer_blocked\": 9, \"transfer_usable\": 12}, \"pool_summary\": {\"deduped_rows\": 2663, \"duplicate_cost_conflicts\": 0, \"raw_rows\": 3676, \"skipped\": {}}, \"quote_basis\": \"credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution\", \"requested_day_offset_days\": null, \"requested_lookback_hours\": 26.0, \"sample_ages_hours\": {\"all_values_sha256\": \"3d6d809e6c05d39b8f25e04e618b9b617ecc195d20f232863f07e3f13537bd00\", \"count\": 18, \"witnesses\": [719.7444839716667, 672.1956019941667, 647.4701954688888, 595.7659270516666, 141.28642326333335, 119.16069938527778, 96.65211664833333, 44.379939351666664]}, \"sample_execution_ids\": {\"all_values_sha256\": \"fb29fb6d5f33990f8f7fc1e3629f1147ad06aa1ed5f33ea018e9d388d9dde24d\", \"count\": 18, \"witnesses\": [\"01M7467XN28GTG8ZW6RXWYV4Z7\", \"01M799FRJHRRY4QJAMESP2Y1ZX\", \"01M7BYC6T1B3EQEPQWZDGHQ2TC\", \"01M7HFWM3PHZX3FX53TM4FCQEZ\", \"01M92878AKPH0SKVZ1DBD0TAWZ\", \"01M94M5ZJ3NTS7Z15M0MY983TY\", \"01M971EYF9ZH44KB95VBVPBXD5\", \"01M9CMXQNW4237TJB97J29CYNG\"]}, \"sample_parameters\": {\"all_values_sha256\": \"4d8cdf8747222714d7054b227c282a761f8a462eb220879f10951432ef9c86a7\", \"count\": 18, \"witnesses\": [\"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\"]}, \"sample_sources\": {\"all_values_sha256\": \"8c7020e280dcb3e0d1f6aa2b1f15361f8ff00e23c1ea20364fcd0eb40b1b1104\", \"count\": 18, \"witnesses\": [[\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"]]}}",
-          "execution_id": null,
-          "financial_authority": false,
-          "kind": "execution",
-          "operation_id": "65e7c02c3f2746c8802d497ea8c967f9",
-          "performance": "medium",
-          "query_id": 8894132,
-          "query_parameters": {
-            "lookback_hours": 26
-          },
-          "query_version": 12,
-          "quote_credits": 1.670575556828384,
-          "shape_version": null,
-          "sql_sha256": "5e0fa23ce398cc2f1a4b16c230b685ee73e3b1a1c77c1f777fbbd61fdec2975d",
-          "valid_until_utc": "2026-12-11T02:15:43.946844Z"
-        },
-        "operation_quote": {
-          "cost_estimate_credits": 1.670575556828384,
-          "estimate_is_authority": false,
-          "estimate_is_hard_cap": false,
-          "evidence": {
-            "aging": {
-              "applied": true,
-              "free_hours": 168.0,
-              "margin_fraction": 0.5,
-              "max_age_hours": 720.0,
-              "max_factor": 1.499768554322162
-            },
-            "calendar_translation": null,
-            "cost_mean_pooled_credits": 0.1335065365,
-            "cost_min_credits": 0.028735295,
-            "cost_observed_max_credits": 1.480617648,
-            "full_evidence_sha256": "a89a65ffbd5da83d80d7d02332c083130c6872bac05764755eb49e97c1de3bad",
-            "identity": {
-              "engine": "medium",
-              "parameters": "{\"lookback_hours\":26}",
-              "query_id": "8894132",
-              "shape_version": null
-            },
-            "lookback_scaling": null,
-            "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
-            "pool_counts": {
-              "exact_stale": 18,
-              "exact_undated": 0,
-              "exact_unknown_cost": 0,
-              "exact_usable": 18,
-              "family_blocked": 0,
-              "family_usable": 0,
-              "matching_rows": 57,
-              "transfer_blocked": 9,
-              "transfer_usable": 12
-            },
-            "pool_summary": {
-              "deduped_rows": 2663,
-              "duplicate_cost_conflicts": 0,
-              "raw_rows": 3676,
-              "skipped": {}
-            },
-            "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
-            "requested_day_offset_days": null,
-            "requested_lookback_hours": 26.0,
-            "sample_ages_hours": {
-              "all_values_sha256": "3d6d809e6c05d39b8f25e04e618b9b617ecc195d20f232863f07e3f13537bd00",
-              "count": 18,
-              "witnesses": [
-                719.7444839716667,
-                672.1956019941667,
-                647.4701954688888,
-                595.7659270516666,
-                141.28642326333335,
-                119.16069938527778,
-                96.65211664833333,
-                44.379939351666664
-              ]
-            },
-            "sample_execution_ids": {
-              "all_values_sha256": "fb29fb6d5f33990f8f7fc1e3629f1147ad06aa1ed5f33ea018e9d388d9dde24d",
-              "count": 18,
-              "witnesses": [
-                "01M7467XN28GTG8ZW6RXWYV4Z7",
-                "01M799FRJHRRY4QJAMESP2Y1ZX",
-                "01M7BYC6T1B3EQEPQWZDGHQ2TC",
-                "01M7HFWM3PHZX3FX53TM4FCQEZ",
-                "01M92878AKPH0SKVZ1DBD0TAWZ",
-                "01M94M5ZJ3NTS7Z15M0MY983TY",
-                "01M971EYF9ZH44KB95VBVPBXD5",
-                "01M9CMXQNW4237TJB97J29CYNG"
-              ]
-            },
-            "sample_parameters": {
-              "all_values_sha256": "4d8cdf8747222714d7054b227c282a761f8a462eb220879f10951432ef9c86a7",
-              "count": 18,
-              "witnesses": [
-                "{\"lookback_hours\":26}",
-                "{\"lookback_hours\":26}",
-                "{\"lookback_hours\":26}",
-                "{\"lookback_hours\":26}",
-                "{\"lookback_hours\":26}",
-                "{\"lookback_hours\":26}",
-                "{\"lookback_hours\":26}",
-                "{\"lookback_hours\":26}"
-              ]
-            },
-            "sample_sources": {
-              "all_values_sha256": "8c7020e280dcb3e0d1f6aa2b1f15361f8ff00e23c1ea20364fcd0eb40b1b1104",
-              "count": 18,
-              "witnesses": [
-                [
-                  "execution_history",
-                  "financial_journal"
-                ],
-                [
-                  "execution_history",
-                  "financial_journal"
-                ],
-                [
-                  "execution_history",
-                  "financial_journal"
-                ],
-                [
-                  "execution_history",
-                  "financial_journal"
-                ],
-                [
-                  "execution_history",
-                  "financial_journal"
-                ],
-                [
-                  "execution_history",
-                  "financial_journal"
-                ],
-                [
-                  "execution_history",
-                  "financial_journal"
-                ],
-                [
-                  "execution_history",
-                  "financial_journal"
-                ]
-              ]
-            }
-          },
-          "expected_credits": 0.1335065365,
-          "kind": "execution",
-          "now_utc": "2026-12-11T02:00:40.455613Z",
-          "reasons": [],
-          "status": "estimated"
-        },
-        "period_end": "2027-01-04T00:00:00Z",
-        "period_start": "2026-12-04T00:00:00Z",
-        "projected_period_credits": 646.2496405017245,
-        "standing_usage": {
-          "credits_included": 4000.0,
-          "credits_used": 53.866,
-          "exact_end": true,
-          "observed_at_utc": "2026-12-11T02:00:40.514341Z",
-          "period_end_utc": "2027-01-04T00:00:00Z",
-          "period_start_utc": "2026-12-04T00:00:00Z",
-          "provider": {
-            "endpoint": "https://api.dune.com/mcp/v1",
-            "protocol_version": "2025-03-26",
-            "session_established": false,
-            "tool": "getUsage",
-            "transport": "mcp_streamable_http"
-          },
-          "raw": {
-            "billingPeriodEnd": "2027-01-04T00:00:00.000Z",
-            "billingPeriodStart": "2026-12-04T00:00:00.000Z",
-            "creditsQuota": 4000,
-            "creditsUsed": 53.866,
-            "subscriptionPlanName": "analyst_fluid_engine_v2"
-          }
-        },
-        "target_credits": 2500
-      },
-      "cost_admission_quote": {
-        "approval_ref": "user-standing-autonomy-20261020",
-        "cost_estimate_credits": 1.670575556828384,
-        "estimate_evidence": "{\"aging\": {\"applied\": true, \"free_hours\": 168.0, \"margin_fraction\": 0.5, \"max_age_hours\": 720.0, \"max_factor\": 1.499768554322162}, \"calendar_translation\": null, \"cost_mean_pooled_credits\": 0.1335065365, \"cost_min_credits\": 0.028735295, \"cost_observed_max_credits\": 1.480617648, \"full_evidence_sha256\": \"a89a65ffbd5da83d80d7d02332c083130c6872bac05764755eb49e97c1de3bad\", \"identity\": {\"engine\": \"medium\", \"parameters\": \"{\\\"lookback_hours\\\":26}\", \"query_id\": \"8894132\", \"shape_version\": null}, \"lookback_scaling\": null, \"method\": \"exact_identity_empirical_envelope_mean_plus_3sigma\", \"pool_counts\": {\"exact_stale\": 18, \"exact_undated\": 0, \"exact_unknown_cost\": 0, \"exact_usable\": 18, \"family_blocked\": 0, \"family_usable\": 0, \"matching_rows\": 57, \"transfer_blocked\": 9, \"transfer_usable\": 12}, \"pool_summary\": {\"deduped_rows\": 2663, \"duplicate_cost_conflicts\": 0, \"raw_rows\": 3676, \"skipped\": {}}, \"quote_basis\": \"credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution\", \"requested_day_offset_days\": null, \"requested_lookback_hours\": 26.0, \"sample_ages_hours\": {\"all_values_sha256\": \"3d6d809e6c05d39b8f25e04e618b9b617ecc195d20f232863f07e3f13537bd00\", \"count\": 18, \"witnesses\": [719.7444839716667, 672.1956019941667, 647.4701954688888, 595.7659270516666, 141.28642326333335, 119.16069938527778, 96.65211664833333, 44.379939351666664]}, \"sample_execution_ids\": {\"all_values_sha256\": \"fb29fb6d5f33990f8f7fc1e3629f1147ad06aa1ed5f33ea018e9d388d9dde24d\", \"count\": 18, \"witnesses\": [\"01M7467XN28GTG8ZW6RXWYV4Z7\", \"01M799FRJHRRY4QJAMESP2Y1ZX\", \"01M7BYC6T1B3EQEPQWZDGHQ2TC\", \"01M7HFWM3PHZX3FX53TM4FCQEZ\", \"01M92878AKPH0SKVZ1DBD0TAWZ\", \"01M94M5ZJ3NTS7Z15M0MY983TY\", \"01M971EYF9ZH44KB95VBVPBXD5\", \"01M9CMXQNW4237TJB97J29CYNG\"]}, \"sample_parameters\": {\"all_values_sha256\": \"4d8cdf8747222714d7054b227c282a761f8a462eb220879f10951432ef9c86a7\", \"count\": 18, \"witnesses\": [\"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\"]}, \"sample_sources\": {\"all_values_sha256\": \"8c7020e280dcb3e0d1f6aa2b1f15361f8ff00e23c1ea20364fcd0eb40b1b1104\", \"count\": 18, \"witnesses\": [[\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"]]}}",
-        "operation_id": "65e7c02c3f2746c8802d497ea8c967f9",
-        "outlier_execution_ids": [
-          "01M8G66ZSF4S2HKMJ2BYCSTME3"
-        ],
-        "performance": "medium",
-        "query_id": 8894132,
-        "query_parameters": {
-          "lookback_hours": 26
-        },
-        "quoted_at_utc": "2026-12-11T02:00:40Z",
-        "shape_version": null,
-        "valid_until_utc": "2026-12-11T02:15:40.508710Z"
-      },
-      "execution_id": "01M9HD9ZAHE8PDJRJ72JFBSCCT",
-      "execution_id_format": "ulid",
-      "financial_attempt_id": "65e7c02c3f2746c8802d497ea8c967f9",
-      "key": "bbb_dex",
-      "operation_approval": {
-        "approval_ref": "user-standing-autonomy-20261020",
-        "approved_at_utc": "2026-12-11T02:00:43.946844Z",
-        "estimate_evidence": "{\"aging\": {\"applied\": true, \"free_hours\": 168.0, \"margin_fraction\": 0.5, \"max_age_hours\": 720.0, \"max_factor\": 1.499768554322162}, \"calendar_translation\": null, \"cost_mean_pooled_credits\": 0.1335065365, \"cost_min_credits\": 0.028735295, \"cost_observed_max_credits\": 1.480617648, \"full_evidence_sha256\": \"a89a65ffbd5da83d80d7d02332c083130c6872bac05764755eb49e97c1de3bad\", \"identity\": {\"engine\": \"medium\", \"parameters\": \"{\\\"lookback_hours\\\":26}\", \"query_id\": \"8894132\", \"shape_version\": null}, \"lookback_scaling\": null, \"method\": \"exact_identity_empirical_envelope_mean_plus_3sigma\", \"pool_counts\": {\"exact_stale\": 18, \"exact_undated\": 0, \"exact_unknown_cost\": 0, \"exact_usable\": 18, \"family_blocked\": 0, \"family_usable\": 0, \"matching_rows\": 57, \"transfer_blocked\": 9, \"transfer_usable\": 12}, \"pool_summary\": {\"deduped_rows\": 2663, \"duplicate_cost_conflicts\": 0, \"raw_rows\": 3676, \"skipped\": {}}, \"quote_basis\": \"credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution\", \"requested_day_offset_days\": null, \"requested_lookback_hours\": 26.0, \"sample_ages_hours\": {\"all_values_sha256\": \"3d6d809e6c05d39b8f25e04e618b9b617ecc195d20f232863f07e3f13537bd00\", \"count\": 18, \"witnesses\": [719.7444839716667, 672.1956019941667, 647.4701954688888, 595.7659270516666, 141.28642326333335, 119.16069938527778, 96.65211664833333, 44.379939351666664]}, \"sample_execution_ids\": {\"all_values_sha256\": \"fb29fb6d5f33990f8f7fc1e3629f1147ad06aa1ed5f33ea018e9d388d9dde24d\", \"count\": 18, \"witnesses\": [\"01M7467XN28GTG8ZW6RXWYV4Z7\", \"01M799FRJHRRY4QJAMESP2Y1ZX\", \"01M7BYC6T1B3EQEPQWZDGHQ2TC\", \"01M7HFWM3PHZX3FX53TM4FCQEZ\", \"01M92878AKPH0SKVZ1DBD0TAWZ\", \"01M94M5ZJ3NTS7Z15M0MY983TY\", \"01M971EYF9ZH44KB95VBVPBXD5\", \"01M9CMXQNW4237TJB97J29CYNG\"]}, \"sample_parameters\": {\"all_values_sha256\": \"4d8cdf8747222714d7054b227c282a761f8a462eb220879f10951432ef9c86a7\", \"count\": 18, \"witnesses\": [\"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\"]}, \"sample_sources\": {\"all_values_sha256\": \"8c7020e280dcb3e0d1f6aa2b1f15361f8ff00e23c1ea20364fcd0eb40b1b1104\", \"count\": 18, \"witnesses\": [[\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"]]}}",
-        "execution_id": null,
-        "financial_authority": false,
-        "kind": "execution",
-        "operation_id": "65e7c02c3f2746c8802d497ea8c967f9",
-        "performance": "medium",
-        "query_id": 8894132,
-        "query_parameters": {
-          "lookback_hours": 26
-        },
-        "query_version": 12,
-        "quote_credits": 1.670575556828384,
-        "shape_version": null,
-        "sql_sha256": "5e0fa23ce398cc2f1a4b16c230b685ee73e3b1a1c77c1f777fbbd61fdec2975d",
-        "valid_until_utc": "2026-12-11T02:15:43.946844Z"
-      },
-      "operation_quote": {
-        "cost_estimate_credits": 1.670575556828384,
-        "estimate_is_authority": false,
-        "estimate_is_hard_cap": false,
-        "evidence": {
-          "aging": {
-            "applied": true,
-            "free_hours": 168.0,
-            "margin_fraction": 0.5,
-            "max_age_hours": 720.0,
-            "max_factor": 1.499768554322162
-          },
-          "calendar_translation": null,
-          "cost_mean_pooled_credits": 0.1335065365,
-          "cost_min_credits": 0.028735295,
-          "cost_observed_max_credits": 1.480617648,
-          "full_evidence_sha256": "a89a65ffbd5da83d80d7d02332c083130c6872bac05764755eb49e97c1de3bad",
-          "identity": {
-            "engine": "medium",
-            "parameters": "{\"lookback_hours\":26}",
-            "query_id": "8894132",
-            "shape_version": null
-          },
-          "lookback_scaling": null,
-          "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
-          "pool_counts": {
-            "exact_stale": 18,
-            "exact_undated": 0,
-            "exact_unknown_cost": 0,
-            "exact_usable": 18,
-            "family_blocked": 0,
-            "family_usable": 0,
-            "matching_rows": 57,
-            "transfer_blocked": 9,
-            "transfer_usable": 12
-          },
-          "pool_summary": {
-            "deduped_rows": 2663,
-            "duplicate_cost_conflicts": 0,
-            "raw_rows": 3676,
-            "skipped": {}
-          },
-          "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
-          "requested_day_offset_days": null,
-          "requested_lookback_hours": 26.0,
-          "sample_ages_hours": {
-            "all_values_sha256": "3d6d809e6c05d39b8f25e04e618b9b617ecc195d20f232863f07e3f13537bd00",
-            "count": 18,
-            "witnesses": [
-              719.7444839716667,
-              672.1956019941667,
-              647.4701954688888,
-              595.7659270516666,
-              141.28642326333335,
-              119.16069938527778,
-              96.65211664833333,
-              44.379939351666664
-            ]
-          },
-          "sample_execution_ids": {
-            "all_values_sha256": "fb29fb6d5f33990f8f7fc1e3629f1147ad06aa1ed5f33ea018e9d388d9dde24d",
-            "count": 18,
-            "witnesses": [
-              "01M7467XN28GTG8ZW6RXWYV4Z7",
-              "01M799FRJHRRY4QJAMESP2Y1ZX",
-              "01M7BYC6T1B3EQEPQWZDGHQ2TC",
-              "01M7HFWM3PHZX3FX53TM4FCQEZ",
-              "01M92878AKPH0SKVZ1DBD0TAWZ",
-              "01M94M5ZJ3NTS7Z15M0MY983TY",
-              "01M971EYF9ZH44KB95VBVPBXD5",
-              "01M9CMXQNW4237TJB97J29CYNG"
-            ]
-          },
-          "sample_parameters": {
-            "all_values_sha256": "4d8cdf8747222714d7054b227c282a761f8a462eb220879f10951432ef9c86a7",
-            "count": 18,
-            "witnesses": [
-              "{\"lookback_hours\":26}",
-              "{\"lookback_hours\":26}",
-              "{\"lookback_hours\":26}",
-              "{\"lookback_hours\":26}",
-              "{\"lookback_hours\":26}",
-              "{\"lookback_hours\":26}",
-              "{\"lookback_hours\":26}",
-              "{\"lookback_hours\":26}"
-            ]
-          },
-          "sample_sources": {
-            "all_values_sha256": "8c7020e280dcb3e0d1f6aa2b1f15361f8ff00e23c1ea20364fcd0eb40b1b1104",
-            "count": 18,
-            "witnesses": [
-              [
-                "execution_history",
-                "financial_journal"
-              ],
-              [
-                "execution_history",
-                "financial_journal"
-              ],
-              [
-                "execution_history",
-                "financial_journal"
-              ],
-              [
-                "execution_history",
-                "financial_journal"
-              ],
-              [
-                "execution_history",
-                "financial_journal"
-              ],
-              [
-                "execution_history",
-                "financial_journal"
-              ],
-              [
-                "execution_history",
-                "financial_journal"
-              ],
-              [
-                "execution_history",
-                "financial_journal"
-              ]
-            ]
-          }
-        },
-        "expected_credits": 0.1335065365,
-        "kind": "execution",
-        "now_utc": "2026-12-11T02:00:40.455613Z",
-        "reasons": [],
-        "status": "estimated"
-      },
-      "post_run_threshold_credits": 0.75,
-      "query_id": 8894132,
-      "query_parameters": {
-        "lookback_hours": 26
-      },
-      "queue_timeout_seconds": 120,
-      "run_timeout_seconds": 180,
-      "shape_version": null,
-      "spec_identity": {
-        "key": "bbb_dex",
-        "performance": "medium",
-        "query_id": 8894132
-      },
-      "submitted_at_utc": "2026-12-11T02:00:47.250128Z",
-      "terminal_status": {
-        "execution_cost_credits": 0.049205883,
-        "execution_ended_at": "2026-12-11T02:00:59.509228651Z",
-        "execution_id": "01M9HD9ZAHE8PDJRJ72JFBSCCT",
-        "execution_started_at": "2026-12-11T02:00:55.677660549Z",
-        "expires_at": "2027-03-11T02:00:59.509239Z",
-        "is_execution_finished": true,
-        "query_id": 8894132,
-        "result_metadata": {
-          "column_names": [
-            "block_date",
-            "block_time",
-            "block_slot",
-            "tx_id",
-            "trader_id",
-            "economic_side",
-            "gross_xnet_bought",
-            "gross_xnet_sold",
-            "net_xnet_change",
-            "trade_value_usd",
-            "primary_project",
-            "trade_source",
-            "project_main_id",
-            "quote_symbol",
-            "quote_mint",
-            "decoded_xnet_leg_count"
-          ],
-          "column_types": [
-            "date",
-            "timestamp(3) with time zone",
-            "bigint",
-            "varchar",
-            "varchar",
-            "varchar(10)",
-            "double",
-            "double",
-            "double",
-            "double",
-            "varchar",
-            "varchar",
-            "varchar",
-            "varchar",
-            "varchar",
-            "bigint"
-          ],
-          "datapoint_count": 0,
-          "execution_time_millis": 3831,
-          "pending_time_millis": 300,
-          "result_set_bytes": 0,
-          "row_count": 0,
-          "total_result_set_bytes": 0,
-          "total_row_count": 0
-        },
-        "state": "QUERY_STATE_COMPLETED",
-        "submitted_at": "2026-12-11T02:00:55.377629Z"
       },
       "timeout_seconds": 360
     },
@@ -85773,7 +84107,7 @@
   "queries": {
     "bbb_dex": {
       "billing": {
-        "credits_used": 53.204,
+        "credits_used": 53.866,
         "forecast": {
           "entries": [
             {
@@ -85783,13 +84117,13 @@
                   "free_hours": 168.0,
                   "margin_fraction": 0.5,
                   "max_age_hours": 720.0,
-                  "max_factor": 1.4917145516978665
+                  "max_factor": 1.4997826735215378
                 },
                 "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.30684866782089554,
+                "cost_mean_pooled_credits": 0.3140720657230769,
                 "cost_min_credits": 0.015911765,
                 "cost_observed_max_credits": 6.478088237,
-                "full_evidence_sha256": "445c594141ca75670777b524bc62b3dd4f0e9c2d487caa9f155237f4d9a6ccf2",
+                "full_evidence_sha256": "302f1661138fcf1a184b6c8ec2318845ce58382efbfe8dfc0d5940da3c768200",
                 "identity": {
                   "engine": "medium",
                   "parameters": "{\"lookback_hours\":6}",
@@ -85802,13 +84136,13 @@
                   "formula": "max(1, requested_hours / sample_hours)",
                   "requested_lookback_hours": 6.0,
                   "sample_lookback_hours": {
-                    "all_values_sha256": "900eab9c1a02c044a81b9f22b821ed883766a84ef59b295760dca17f416cd8b4",
-                    "count": 67,
+                    "all_values_sha256": "3e7a52de494bcf47038a679f9fda5f3e6ea5e7542f90928d0457240ec33d6b78",
+                    "count": 65,
                     "witnesses": [
-                      9.0,
-                      9.0,
                       8.0,
                       12.0,
+                      12.0,
+                      11.0,
                       13.0,
                       13.0,
                       11.0,
@@ -85816,8 +84150,8 @@
                     ]
                   },
                   "scaling_factors": {
-                    "all_values_sha256": "65de62c73c80fd30b6de0d32c76c01df3982103f2155d708af49a502f46d35c1",
-                    "count": 67,
+                    "all_values_sha256": "7be352f8895df5e07c0bb57a95352eadaddb0b9c344397ea65044dd124e8424b",
+                    "count": 65,
                     "witnesses": [
                       1.0,
                       1.0,
@@ -85839,40 +84173,40 @@
                   "family_blocked": 0,
                   "family_usable": 0,
                   "matching_rows": 342,
-                  "transfer_blocked": 265,
-                  "transfer_usable": 67
+                  "transfer_blocked": 267,
+                  "transfer_usable": 65
                 },
                 "pool_summary": {
-                  "deduped_rows": 2657,
+                  "deduped_rows": 2663,
                   "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3670,
+                  "raw_rows": 3676,
                   "skipped": {}
                 },
                 "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
                 "requested_day_offset_days": null,
                 "requested_lookback_hours": 6.0,
                 "sample_ages_hours": {
-                  "all_values_sha256": "5193bac9076382fd1579da8ce37dacc8b0462f1a7f395a7b8e31ef5ec29cf0a5",
-                  "count": 67,
+                  "all_values_sha256": "3851997843968d38aa69c4040cbd797c07cd3039597e83d83eac104032970b35",
+                  "count": 65,
                   "witnesses": [
-                    710.8528650744445,
-                    705.9971869044444,
-                    702.3334654475,
-                    694.9634030169444,
-                    262.3382214033333,
-                    253.7921761438889,
-                    247.63816461583335,
-                    238.77131906666668
+                    719.7600715677778,
+                    712.3900091372223,
+                    704.5437289883333,
+                    698.2952548244444,
+                    279.76482752361113,
+                    271.2187822641667,
+                    265.0647707361111,
+                    256.1979251869445
                   ]
                 },
                 "sample_execution_ids": {
-                  "all_values_sha256": "358211f3a8554dee5c249200cbb06da966d1ba2d091e8e679236f8c109c9a153",
-                  "count": 67,
+                  "all_values_sha256": "84ae636c8f2a8b4c167f7f0cdcb7a2163237ef1d0739ecda29edcf55292bfee2",
+                  "count": 65,
                   "witnesses": [
-                    "01M738Y9WRNN6E9GA629MNR8XN",
-                    "01M73SKMG697GBF65N434JN21Z",
                     "01M746611Y2MEZJNVGHY9XP2KD",
                     "01M74ZFW463C3VA1XXC0QTRAAV",
+                    "01M75TDSFS763A6YMTJVS9E450",
+                    "01M76FWF0212M5ZST3W5Q4K2EK",
                     "01M8KCSC4GRXZP8TYW8ZN6921C",
                     "01M8MA4G2W55FT0ASP4F2BXRCB",
                     "01M8MZ8HENY1VS4SSBX9VC1NYQ",
@@ -85880,13 +84214,13 @@
                   ]
                 },
                 "sample_parameters": {
-                  "all_values_sha256": "84a00ae82171183da03b58b08a86db3bc2050f98a7f1184467bf777c4e9af36f",
-                  "count": 67,
+                  "all_values_sha256": "85c103460e7aaf04fe0faed3090884e2c5e80dd31fa03712b32535a28d264630",
+                  "count": 65,
                   "witnesses": [
-                    "{\"lookback_hours\":9}",
-                    "{\"lookback_hours\":9}",
                     "{\"lookback_hours\":8}",
                     "{\"lookback_hours\":12}",
+                    "{\"lookback_hours\":12}",
+                    "{\"lookback_hours\":11}",
                     "{\"lookback_hours\":13}",
                     "{\"lookback_hours\":13}",
                     "{\"lookback_hours\":11}",
@@ -85894,8 +84228,8 @@
                   ]
                 },
                 "sample_sources": {
-                  "all_values_sha256": "6a0a662b3e36398542f8cf7338b6fd097af2e429c539b17b65e40d85a1e4ee24",
-                  "count": 67,
+                  "all_values_sha256": "69bd1be10091a6c69820992ceb1ccc246507459895772b79c5abc9787c8fc2b4",
+                  "count": 65,
                   "witnesses": [
                     [
                       "execution_history",
@@ -85932,11 +84266,11 @@
                   ]
                 }
               },
-              "expected_compute_credits": 0.30684866782089554,
-              "expected_export_credits": 0.325921,
+              "expected_compute_credits": 0.3140720657230769,
+              "expected_export_credits": 0.32737286821705425,
               "key": "xnet_transfers",
-              "runs": 296,
-              "total_credits": 187.2998216749851
+              "runs": 287,
+              "total_credits": 184.09469604081764
             },
             {
               "estimate_evidence": {
@@ -85945,13 +84279,13 @@
                   "free_hours": 168.0,
                   "margin_fraction": 0.5,
                   "max_age_hours": 720.0,
-                  "max_factor": 1.4839840205127819
+                  "max_factor": 1.499768995452647
                 },
                 "calendar_translation": null,
                 "cost_mean_pooled_credits": 0.1335065365,
                 "cost_min_credits": 0.028735295,
                 "cost_observed_max_credits": 1.480617648,
-                "full_evidence_sha256": "02995cd49876637c1a31681632ef50e427ad73626ff1090a98c209a1cffc6470",
+                "full_evidence_sha256": "f8669af1e2bbbef72f722712f33652707f55ccae287bd4ca4657f202aa1d031a",
                 "identity": {
                   "engine": "medium",
                   "parameters": "{\"lookback_hours\":26}",
@@ -85967,31 +84301,31 @@
                   "exact_usable": 18,
                   "family_blocked": 0,
                   "family_usable": 0,
-                  "matching_rows": 56,
+                  "matching_rows": 57,
                   "transfer_blocked": 9,
-                  "transfer_usable": 11
+                  "transfer_usable": 12
                 },
                 "pool_summary": {
-                  "deduped_rows": 2657,
+                  "deduped_rows": 2663,
                   "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3670,
+                  "raw_rows": 3676,
                   "skipped": {}
                 },
                 "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
                 "requested_day_offset_days": null,
                 "requested_lookback_hours": 26.0,
                 "sample_ages_hours": {
-                  "all_values_sha256": "8fdbbab57fa0d2e1a43956e47d341b6f7604e1d52763c11b1526002a7402d152",
+                  "all_values_sha256": "79f0a7c366cca682fe4b7d97c736c888fcd788e8ee70253ae33c890bdaf79f3b",
                   "count": 18,
                   "witnesses": [
-                    702.3183586461112,
-                    654.7694766686112,
-                    630.0440701433333,
-                    578.3398017261111,
-                    123.86029793777777,
-                    101.73457405972222,
-                    79.22599132277779,
-                    26.95381402611111
+                    719.7449709797222,
+                    672.1960890022222,
+                    647.4706824769445,
+                    595.7664140597223,
+                    141.28691027138888,
+                    119.16118639333334,
+                    96.65260365638889,
+                    44.38042635972222
                   ]
                 },
                 "sample_execution_ids": {
@@ -86062,10 +84396,10 @@
                 }
               },
               "expected_compute_credits": 0.1335065365,
-              "expected_export_credits": 0.01917238095238095,
+              "expected_export_credits": 0.018726511627906978,
               "key": "bbb_dex",
-              "runs": 25,
-              "total_credits": 3.8169729363095235
+              "runs": 24,
+              "total_credits": 3.6535931550697676
             },
             {
               "estimate_evidence": {
@@ -86074,13 +84408,13 @@
                   "free_hours": 168.0,
                   "margin_fraction": 0.5,
                   "max_age_hours": 720.0,
-                  "max_factor": 1.498652358890147
+                  "max_factor": 1.4997442916201187
                 },
                 "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.3460446692,
+                "cost_mean_pooled_credits": 0.3523129680123457,
                 "cost_min_credits": 0.048411649,
                 "cost_observed_max_credits": 6.598882353,
-                "full_evidence_sha256": "ee216314f0d805b5f6ce94cc629bccfca4f811bdb37187f63dd718efe65232dd",
+                "full_evidence_sha256": "d1428ce9464059cf2e71dc0976165b5cbab070c4e1e454afdb3d3246deb791c0",
                 "identity": {
                   "engine": "medium",
                   "parameters": "",
@@ -86090,10 +84424,10 @@
                 "lookback_scaling": null,
                 "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
                 "pool_counts": {
-                  "exact_stale": 436,
+                  "exact_stale": 440,
                   "exact_undated": 0,
                   "exact_unknown_cost": 0,
-                  "exact_usable": 85,
+                  "exact_usable": 81,
                   "family_blocked": 0,
                   "family_usable": 0,
                   "matching_rows": 521,
@@ -86101,298 +84435,40 @@
                   "transfer_usable": 0
                 },
                 "pool_summary": {
-                  "deduped_rows": 2657,
+                  "deduped_rows": 2663,
                   "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3670,
+                  "raw_rows": 3676,
                   "skipped": {}
                 },
                 "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
                 "requested_day_offset_days": null,
                 "requested_lookback_hours": null,
                 "sample_ages_hours": {
-                  "all_values_sha256": "43aeaed8d37db885e6c24bc82e38431fe396013acb2ef598798510777a50720b",
-                  "count": 85,
+                  "all_values_sha256": "aaac2df3fea089b7024b08cd625ead738f95d67a49b01e82d5d85663312fc140",
+                  "count": 81,
                   "witnesses": [
-                    718.5122042147223,
-                    714.8959644241668,
-                    710.8284374425,
-                    705.9739712316667,
-                    47.824094871944446,
-                    35.4886844175,
-                    26.89257895361111,
-                    13.075978339722221
+                    719.7176979486111,
+                    712.36326937,
+                    704.5167702691667,
+                    698.2705518519446,
+                    65.25071337722223,
+                    52.915302922777784,
+                    44.319197458888894,
+                    30.502596845
                   ]
                 },
                 "sample_execution_ids": {
-                  "all_values_sha256": "997a44f4bef32806a4fd338c8d12d753c4e07843d401cdffadbded7ae6f632c9",
-                  "count": 85,
+                  "all_values_sha256": "e2c763f1fe4a25db5e4ec006d56251d307164144d8de9fcc628f8ddb32b1b61c",
+                  "count": 81,
                   "witnesses": [
-                    "01M72EMWWEAWSA9MWKA1Z5R4FR",
-                    "01M72V248D2SZGHRSNZP1AGF9F",
-                    "01M739106SSJ943KJXB88VF7KA",
-                    "01M73SP9SHP9DJKRGFHM5CHYJR",
+                    "01M746AYAFVK8VQ0Q6DBNF2ENC",
+                    "01M74ZJXSP3TMM3KQ1X19J8151",
+                    "01M75TGZXPH8Z3KE1T2Q6ZTDA1",
+                    "01M76FZ4TGXDK9ME1AK9QTVYFN",
                     "01M9AD8TV5J9X1RVY4V78880PF",
                     "01M9BQM28QZ984GZMDYPXZWAXD",
                     "01M9CN30WPQ23QSX3EDQH0Y1ET",
                     "01M9E4JD85KA8SKMQJXE2M8CVH"
-                  ]
-                },
-                "sample_parameters": {
-                  "all_values_sha256": "100d088c0dc6a8d0a13023fc3ead50ac93ad06c2c06e6dd6b5b8e44a67aeab70",
-                  "count": 85,
-                  "witnesses": [
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                "sample_sources": {
-                  "all_values_sha256": "02605342bb9fa42745f89f5090d2043b012e015b2a11d042a6d8e99ee8fee64c",
-                  "count": 85,
-                  "witnesses": [
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ]
-                  ]
-                }
-              },
-              "expected_compute_credits": 0.3460446692,
-              "expected_export_credits": 0.0,
-              "key": "current",
-              "runs": 592,
-              "total_credits": 204.8584441664
-            },
-            {
-              "estimate_evidence": {
-                "aging": {
-                  "applied": true,
-                  "free_hours": 168.0,
-                  "margin_fraction": 0.5,
-                  "max_age_hours": 720.0,
-                  "max_factor": 1.4986399012902576
-                },
-                "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.1269487241,
-                "cost_min_credits": 0.089892346,
-                "cost_observed_max_credits": 0.253193063,
-                "full_evidence_sha256": "82d9f5c036bbad8ca7d0c0a853c97b0d45ed2ca80011b3e1ba00ec62bea7bd38",
-                "identity": {
-                  "engine": "medium",
-                  "parameters": "",
-                  "query_id": "8895090",
-                  "shape_version": null
-                },
-                "lookback_scaling": null,
-                "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
-                "pool_counts": {
-                  "exact_stale": 291,
-                  "exact_undated": 0,
-                  "exact_unknown_cost": 0,
-                  "exact_usable": 80,
-                  "family_blocked": 0,
-                  "family_usable": 0,
-                  "matching_rows": 371,
-                  "transfer_blocked": 0,
-                  "transfer_usable": 0
-                },
-                "pool_summary": {
-                  "deduped_rows": 2657,
-                  "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3670,
-                  "skipped": {}
-                },
-                "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
-                "requested_day_offset_days": null,
-                "requested_lookback_hours": null,
-                "sample_ages_hours": {
-                  "all_values_sha256": "6c9bb1872f03c61a5603a7311d6336c86a9a2493cf3e5e7073a19668fffdb060",
-                  "count": 80,
-                  "witnesses": [
-                    718.4984510244444,
-                    714.8817794863888,
-                    710.8057455302777,
-                    702.3079223274999,
-                    56.692621405833336,
-                    47.81476993555555,
-                    26.944452407777778,
-                    13.120897377777778
-                  ]
-                },
-                "sample_execution_ids": {
-                  "all_values_sha256": "af764fa1a72c90afec17e7297f4fda7b35dd0ab9b68cec1750874020b55e5a79",
-                  "count": 80,
-                  "witnesses": [
-                    "01M72EPDE2ESQ3RP9SF753DBYV",
-                    "01M72V3R9AMCFS4TDYNXCX6FWR",
-                    "01M7393J3APGNM1JC27CVSRVSB",
-                    "01M74695CA22NC5B9GNE9RTQ6V",
-                    "01M99ETJHDDKHYQN8SK6QDZ6CM",
-                    "01M9AD9XPJ5QRXDNC5RBG1SVHP",
-                    "01M9CMYSYCH3J64RVZJN4KECJS",
-                    "01M9E4DGJQX8B0E5MK9CP5ZFT7"
-                  ]
-                },
-                "sample_parameters": {
-                  "all_values_sha256": "048ffa2cfda2062d5e3b0e8db0a4b8667c15cc3178ad806cc9d984b7f92c0c37",
-                  "count": 80,
-                  "witnesses": [
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    "",
-                    ""
-                  ]
-                },
-                "sample_sources": {
-                  "all_values_sha256": "734ef04cadab5ed3aee06b9cae207b13b5fa07b5c41a0c70ee4b18aa6f86f98f",
-                  "count": 80,
-                  "witnesses": [
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ],
-                    [
-                      "execution_history",
-                      "financial_journal"
-                    ]
-                  ]
-                }
-              },
-              "expected_compute_credits": 0.1269487241,
-              "expected_export_credits": 0.0,
-              "key": "burns",
-              "runs": 296,
-              "total_credits": 37.5768223336
-            },
-            {
-              "estimate_evidence": {
-                "aging": {
-                  "applied": true,
-                  "free_hours": 168.0,
-                  "margin_fraction": 0.5,
-                  "max_age_hours": 720.0,
-                  "max_factor": 1.4986462688292572
-                },
-                "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.1197660148271605,
-                "cost_min_credits": 0.09735981,
-                "cost_observed_max_credits": 0.446581579,
-                "full_evidence_sha256": "2c6558691900b25772873193650165d6e308de89b9e950bd853e54fc45bb02db",
-                "identity": {
-                  "engine": "medium",
-                  "parameters": "",
-                  "query_id": "8895091",
-                  "shape_version": null
-                },
-                "lookback_scaling": null,
-                "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
-                "pool_counts": {
-                  "exact_stale": 289,
-                  "exact_undated": 0,
-                  "exact_unknown_cost": 0,
-                  "exact_usable": 81,
-                  "family_blocked": 0,
-                  "family_usable": 0,
-                  "matching_rows": 370,
-                  "transfer_blocked": 0,
-                  "transfer_usable": 0
-                },
-                "pool_summary": {
-                  "deduped_rows": 2657,
-                  "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3670,
-                  "skipped": {}
-                },
-                "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
-                "requested_day_offset_days": null,
-                "requested_lookback_hours": null,
-                "sample_ages_hours": {
-                  "all_values_sha256": "1ed1bfb084f56be55b1e47acf1f75931cfa9ea2ad9d5db17adf8dd28354cfe6c",
-                  "count": 81,
-                  "witnesses": [
-                    718.5054807875,
-                    714.8890636627779,
-                    710.8136813058333,
-                    705.9531566652777,
-                    47.844801090833336,
-                    35.508417040000005,
-                    26.925340685555554,
-                    13.098576192777777
-                  ]
-                },
-                "sample_execution_ids": {
-                  "all_values_sha256": "9ade71ff5c6cf140a1f7e85cce806b6c754a0987177f78772b516ff4169ba54a",
-                  "count": 81,
-                  "witnesses": [
-                    "01M72ENMWX03QKBKFZT8RMZ77B",
-                    "01M72V2YW1RGKETSWE0B13AVS1",
-                    "01M7392PBCCWTZ31FFPST4N6Y0",
-                    "01M73SRP1RNCSQSJ7768C65154",
-                    "01M9AD6M58VW9M3R34CHBADM70",
-                    "01M9BQHYF35R3XEA648CKAM5KV",
-                    "01M9CN0XB52EFDWB5DF6ZWDY91",
-                    "01M9E4FZ2QV4MEMME3094HX4E8"
                   ]
                 },
                 "sample_parameters": {
@@ -86448,11 +84524,11 @@
                   ]
                 }
               },
-              "expected_compute_credits": 0.1197660148271605,
+              "expected_compute_credits": 0.3523129680123457,
               "expected_export_credits": 0.0,
-              "key": "tokenomics",
-              "runs": 296,
-              "total_credits": 35.450740388839506
+              "key": "current",
+              "runs": 574,
+              "total_credits": 202.2276436390864
             },
             {
               "estimate_evidence": {
@@ -86461,13 +84537,271 @@
                   "free_hours": 168.0,
                   "margin_fraction": 0.5,
                   "max_age_hours": 720.0,
-                  "max_factor": 1.4986591997524155
+                  "max_factor": 1.4997595531962058
                 },
                 "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.11179586932941177,
+                "cost_mean_pooled_credits": 0.127005371525641,
+                "cost_min_credits": 0.089892346,
+                "cost_observed_max_credits": 0.253193063,
+                "full_evidence_sha256": "9c102f970ef2c8332d898ce8826eaea0a49627c4ce9f86f0d69d3e1929fb0e82",
+                "identity": {
+                  "engine": "medium",
+                  "parameters": "",
+                  "query_id": "8895090",
+                  "shape_version": null
+                },
+                "lookback_scaling": null,
+                "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
+                "pool_counts": {
+                  "exact_stale": 294,
+                  "exact_undated": 0,
+                  "exact_unknown_cost": 0,
+                  "exact_usable": 78,
+                  "family_blocked": 0,
+                  "family_usable": 0,
+                  "matching_rows": 372,
+                  "transfer_blocked": 0,
+                  "transfer_usable": 0
+                },
+                "pool_summary": {
+                  "deduped_rows": 2663,
+                  "duplicate_cost_conflicts": 0,
+                  "raw_rows": 3676,
+                  "skipped": {}
+                },
+                "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
+                "requested_day_offset_days": null,
+                "requested_lookback_hours": null,
+                "sample_ages_hours": {
+                  "all_values_sha256": "badbe49d7de18f3fcdfd755c921dbfc29a395d1d35edd42ca365f9c48895adcc",
+                  "count": 78,
+                  "witnesses": [
+                    719.7345467286111,
+                    712.3554366455555,
+                    704.5087472,
+                    698.2637043652778,
+                    65.24139433666667,
+                    44.37107680888889,
+                    30.54752177888889,
+                    17.407203115833333
+                  ]
+                },
+                "sample_execution_ids": {
+                  "all_values_sha256": "74281a0b70062bc333fe0d61bcf8dd0d068e56c0a2e65d9d7b49200e4b14a3d5",
+                  "count": 78,
+                  "witnesses": [
+                    "01M74695CA22NC5B9GNE9RTQ6V",
+                    "01M74ZKVHYYWWKHM774GZQB8SG",
+                    "01M75THXF9YEDFWKXWZ6TJKS8T",
+                    "01M76G00T8A9CE62M520WK47CK",
+                    "01M9AD9XPJ5QRXDNC5RBG1SVHP",
+                    "01M9CMYSYCH3J64RVZJN4KECJS",
+                    "01M9E4DGJQX8B0E5MK9CP5ZFT7",
+                    "01M9FHH4R5287WABGSPZSZKQ71"
+                  ]
+                },
+                "sample_parameters": {
+                  "all_values_sha256": "b6f7cc7eed8ac4d85f824a8ef6ee885aba22a8edc220d291421663d9f5dc50cd",
+                  "count": 78,
+                  "witnesses": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                "sample_sources": {
+                  "all_values_sha256": "c406223dd790e913f0c70436ceed84f0c4fc9f656d4d3b9add28862af37dbb0a",
+                  "count": 78,
+                  "witnesses": [
+                    [
+                      "execution_history",
+                      "financial_journal"
+                    ],
+                    [
+                      "execution_history",
+                      "financial_journal"
+                    ],
+                    [
+                      "execution_history",
+                      "financial_journal"
+                    ],
+                    [
+                      "execution_history",
+                      "financial_journal"
+                    ],
+                    [
+                      "execution_history",
+                      "financial_journal"
+                    ],
+                    [
+                      "execution_history",
+                      "financial_journal"
+                    ],
+                    [
+                      "execution_history",
+                      "financial_journal"
+                    ],
+                    [
+                      "execution_history",
+                      "financial_journal"
+                    ]
+                  ]
+                }
+              },
+              "expected_compute_credits": 0.127005371525641,
+              "expected_export_credits": 0.0,
+              "key": "burns",
+              "runs": 287,
+              "total_credits": 36.45054162785897
+            },
+            {
+              "estimate_evidence": {
+                "aging": {
+                  "applied": true,
+                  "free_hours": 168.0,
+                  "margin_fraction": 0.5,
+                  "max_age_hours": 720.0,
+                  "max_factor": 1.4997303408164755
+                },
+                "calendar_translation": null,
+                "cost_mean_pooled_credits": 0.11971748034615384,
+                "cost_min_credits": 0.09735981,
+                "cost_observed_max_credits": 0.446581579,
+                "full_evidence_sha256": "73c56ddf6c35f63e583f5239d12de127b70f595f9f959178e9afbac26c0fa97e",
+                "identity": {
+                  "engine": "medium",
+                  "parameters": "",
+                  "query_id": "8895091",
+                  "shape_version": null
+                },
+                "lookback_scaling": null,
+                "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
+                "pool_counts": {
+                  "exact_stale": 293,
+                  "exact_undated": 0,
+                  "exact_unknown_cost": 0,
+                  "exact_usable": 78,
+                  "family_blocked": 0,
+                  "family_usable": 0,
+                  "matching_rows": 371,
+                  "transfer_blocked": 0,
+                  "transfer_usable": 0
+                },
+                "pool_summary": {
+                  "deduped_rows": 2663,
+                  "duplicate_cost_conflicts": 0,
+                  "raw_rows": 3676,
+                  "skipped": {}
+                },
+                "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
+                "requested_day_offset_days": null,
+                "requested_lookback_hours": null,
+                "sample_ages_hours": {
+                  "all_values_sha256": "4296062b9bda20f60f758b3e7fa801f757899804a6d84ed75c2571c1d4207fca",
+                  "count": 78,
+                  "witnesses": [
+                    719.7022962613889,
+                    712.3400241822221,
+                    704.4908097966668,
+                    698.2483192419444,
+                    52.93504733027778,
+                    44.35197097583333,
+                    30.525206483055555,
+                    17.390498674722224
+                  ]
+                },
+                "sample_execution_ids": {
+                  "all_values_sha256": "ad46fbae7d5371ad8e8af6699423207d19bdd1b5574335c05aef2aa91eb6aea8",
+                  "count": 78,
+                  "witnesses": [
+                    "01M746CPTZCHHMP2CW8N06RY5R",
+                    "01M74ZNHT15V1MQRZFS0W2CT19",
+                    "01M75TKWQJPWQZ9RG4Q7MK1RXD",
+                    "01M76G1PZYN4YK87QEMQVJ07W8",
+                    "01M9BQHYF35R3XEA648CKAM5KV",
+                    "01M9CN0XB52EFDWB5DF6ZWDY91",
+                    "01M9E4FZ2QV4MEMME3094HX4E8",
+                    "01M9FHJZP6XGGJQP7WP6VP22KC"
+                  ]
+                },
+                "sample_parameters": {
+                  "all_values_sha256": "b6f7cc7eed8ac4d85f824a8ef6ee885aba22a8edc220d291421663d9f5dc50cd",
+                  "count": 78,
+                  "witnesses": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                "sample_sources": {
+                  "all_values_sha256": "c406223dd790e913f0c70436ceed84f0c4fc9f656d4d3b9add28862af37dbb0a",
+                  "count": 78,
+                  "witnesses": [
+                    [
+                      "execution_history",
+                      "financial_journal"
+                    ],
+                    [
+                      "execution_history",
+                      "financial_journal"
+                    ],
+                    [
+                      "execution_history",
+                      "financial_journal"
+                    ],
+                    [
+                      "execution_history",
+                      "financial_journal"
+                    ],
+                    [
+                      "execution_history",
+                      "financial_journal"
+                    ],
+                    [
+                      "execution_history",
+                      "financial_journal"
+                    ],
+                    [
+                      "execution_history",
+                      "financial_journal"
+                    ],
+                    [
+                      "execution_history",
+                      "financial_journal"
+                    ]
+                  ]
+                }
+              },
+              "expected_compute_credits": 0.11971748034615384,
+              "expected_export_credits": 0.0,
+              "key": "tokenomics",
+              "runs": 287,
+              "total_credits": 34.35891685934615
+            },
+            {
+              "estimate_evidence": {
+                "aging": {
+                  "applied": true,
+                  "free_hours": 168.0,
+                  "margin_fraction": 0.5,
+                  "max_age_hours": 720.0,
+                  "max_factor": 1.4997522932329408
+                },
+                "calendar_translation": null,
+                "cost_mean_pooled_credits": 0.11142138919512196,
                 "cost_min_credits": 0.087761723,
                 "cost_observed_max_credits": 0.182560767,
-                "full_evidence_sha256": "f22ff8da7ede04c8ff916c45f012b029c2b391bfc0cce34cfbb846dd24e9d55d",
+                "full_evidence_sha256": "a5e1768b328da90c180855d3800baa9fb13fa9bc65c85f4a3394abbd51ef158a",
                 "identity": {
                   "engine": "medium",
                   "parameters": "",
@@ -86477,56 +84811,56 @@
                 "lookback_scaling": null,
                 "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
                 "pool_counts": {
-                  "exact_stale": 301,
+                  "exact_stale": 305,
                   "exact_undated": 0,
                   "exact_unknown_cost": 0,
-                  "exact_usable": 85,
+                  "exact_usable": 82,
                   "family_blocked": 0,
                   "family_usable": 0,
-                  "matching_rows": 386,
+                  "matching_rows": 387,
                   "transfer_blocked": 0,
                   "transfer_usable": 0
                 },
                 "pool_summary": {
-                  "deduped_rows": 2657,
+                  "deduped_rows": 2663,
                   "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3670,
+                  "raw_rows": 3676,
                   "skipped": {}
                 },
                 "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
                 "requested_day_offset_days": null,
                 "requested_lookback_hours": null,
                 "sample_ages_hours": {
-                  "all_values_sha256": "563612f1c37cdf768afdff5b832664ab02faf59f80e386f4a791e132447ef20b",
-                  "count": 85,
+                  "all_values_sha256": "8467ec87aab99e14bdf8978d2b454edf7713837ed48c8113e975e32d0ad60682",
+                  "count": 82,
                   "witnesses": [
-                    718.5197565266667,
-                    714.9049567052778,
-                    710.83812559,
-                    705.9818008430556,
-                    47.83487730166667,
-                    35.498743575,
-                    26.915786464722224,
-                    13.087821114722223
+                    719.7265317291667,
+                    712.3725115083334,
+                    704.5256743130556,
+                    698.2795249766666,
+                    52.925379705,
+                    44.34242259472222,
+                    30.51445724472222,
+                    17.382079645
                   ]
                 },
                 "sample_execution_ids": {
-                  "all_values_sha256": "df2ee9aeb1d747ee2b39a319753e3f09e3920273619dd97ad4ad4f82f41f425b",
-                  "count": 85,
+                  "all_values_sha256": "52355844c3655d38ed2031c11c6701341f967a7ad819953160366d5e4be604ad",
+                  "count": 82,
                   "witnesses": [
-                    "01M72EM2Q5XTSM39SGKRZY9QJF",
-                    "01M72V1707CB6346QPTX7D56PB",
-                    "01M73900D0H416K3KPKAR1B709",
-                    "01M73SNHCP3R7RR4D16XHDTB38",
-                    "01M9AD7Q6PGNVBT3C989Q1ZKJJ",
+                    "01M746A1Q3GBRH49EABBHVRH3J",
+                    "01M74ZHZNHZ7QK8ANASS0TY3YD",
+                    "01M75TG24MB6WCA7GGP8PF1N68",
+                    "01M76FY9BF3XRN0PVTFSZPXA8C",
                     "01M9BQK0F55V2K9KR2S9N9TBYK",
                     "01M9CN1YTAFGF6XPEE10J3N66Z",
-                    "01M9E4H4YKN8FP3S08B2XAXTGC"
+                    "01M9E4H4YKN8FP3S08B2XAXTGC",
+                    "01M9FHKXEJGS0F5R8T4JDSG7M2"
                   ]
                 },
                 "sample_parameters": {
-                  "all_values_sha256": "100d088c0dc6a8d0a13023fc3ead50ac93ad06c2c06e6dd6b5b8e44a67aeab70",
-                  "count": 85,
+                  "all_values_sha256": "671070d952fc6715f52e93a27e45b94ce58b0b361efb8711d448ce9c5a71c135",
+                  "count": 82,
                   "witnesses": [
                     "",
                     "",
@@ -86539,8 +84873,8 @@
                   ]
                 },
                 "sample_sources": {
-                  "all_values_sha256": "02605342bb9fa42745f89f5090d2043b012e015b2a11d042a6d8e99ee8fee64c",
-                  "count": 85,
+                  "all_values_sha256": "c0ae8b8dc0aba1734335b7af7a016a616ee28a099956d4f4728bf4f2680f42c2",
+                  "count": 82,
                   "witnesses": [
                     [
                       "execution_history",
@@ -86577,11 +84911,11 @@
                   ]
                 }
               },
-              "expected_compute_credits": 0.11179586932941177,
+              "expected_compute_credits": 0.11142138919512196,
               "expected_export_credits": 0.0,
               "key": "holders",
-              "runs": 296,
-              "total_credits": 33.09157732150588
+              "runs": 287,
+              "total_credits": 31.977938699000003
             },
             {
               "estimate_evidence": {
@@ -86590,13 +84924,13 @@
                   "free_hours": 168.0,
                   "margin_fraction": 0.5,
                   "max_age_hours": 720.0,
-                  "max_factor": 1.4986335799363426
+                  "max_factor": 1.4997377996641001
                 },
                 "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.11200502194936708,
+                "cost_mean_pooled_credits": 0.11173021297402598,
                 "cost_min_credits": 0.097350719,
                 "cost_observed_max_credits": 0.167222489,
-                "full_evidence_sha256": "87c5fe03de704bc8e948f29f5d5ecff7d37a5c581cfc6f61a626d9ecca88191a",
+                "full_evidence_sha256": "1b91ff64f64d305c24b470bbe65ca280fb499106770c58ac7e91a3ebfc9d744e",
                 "identity": {
                   "engine": "medium",
                   "parameters": "",
@@ -86606,56 +84940,56 @@
                 "lookback_scaling": null,
                 "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
                 "pool_counts": {
-                  "exact_stale": 406,
+                  "exact_stale": 409,
                   "exact_undated": 0,
                   "exact_unknown_cost": 0,
-                  "exact_usable": 79,
+                  "exact_usable": 77,
                   "family_blocked": 0,
                   "family_usable": 0,
-                  "matching_rows": 485,
+                  "matching_rows": 486,
                   "transfer_blocked": 0,
                   "transfer_usable": 0
                 },
                 "pool_summary": {
-                  "deduped_rows": 2657,
+                  "deduped_rows": 2663,
                   "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3670,
+                  "raw_rows": 3676,
                   "skipped": {}
                 },
                 "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
                 "requested_day_offset_days": null,
                 "requested_lookback_hours": null,
                 "sample_ages_hours": {
-                  "all_values_sha256": "70c180adba9a19a44b7c6f8afe3eb1cab74cf188d69f15448a846df87185340f",
-                  "count": 79,
+                  "all_values_sha256": "f6f4ac1cc4aa2497e174c8fdb404d64a0bcc4ca5c9936e721c553897e61f3b7c",
+                  "count": 77,
                   "witnesses": [
-                    718.4914722497222,
-                    710.8213858277777,
-                    705.9602300730556,
-                    702.2838885286111,
-                    47.85485040305556,
-                    35.51826211111111,
-                    26.934838592499997,
-                    13.109774861944445
+                    719.7105308291666,
+                    712.3477217108333,
+                    704.4994167858333,
+                    698.2558833538889,
+                    52.94490441166666,
+                    44.36148089305556,
+                    30.5364171625,
+                    17.398974004166668
                   ]
                 },
                 "sample_execution_ids": {
-                  "all_values_sha256": "e19919c2c9e0a085a240c89bf8a86710191136c2ce1b9356101f511ffed95b90",
-                  "count": 79,
+                  "all_values_sha256": "46e0617a7d79a1ddbf62a2839b614d5af54b1549b9e557fbf4e5fc4b9cb70b70",
+                  "count": 77,
                   "witnesses": [
-                    "01M72EQ6722PQPN37MEGMXSGPB",
-                    "01M7391VBTWQ0TX5FB4RW8MBKJ",
-                    "01M73SQX9XH5ZV69X1R9FXFASJ",
                     "01M746BSWDV0ZRXHWSNJVHF1WC",
-                    "01M9AD5GZB0P1NWJ5JQF6AXPMA",
+                    "01M74ZMPRKSTE7RQMTYGEV06GM",
+                    "01M75TJYGNXZXF93VY61RX1VMB",
+                    "01M76G0WGB1XZJBZ78JGCJ0DFP",
                     "01M9BQGVT2SY4RAQ5N1EN3Z5FT",
                     "01M9CMZVW6B6B23YZRAMVAJY3Q",
-                    "01M9E4EQRG0SMR7WXEH205CMM5"
+                    "01M9E4EQRG0SMR7WXEH205CMM5",
+                    "01M9FHJ235MHMQND3BX8FDF0KE"
                   ]
                 },
                 "sample_parameters": {
-                  "all_values_sha256": "742fcc8a3ff6726fa7662c1bf9e3142316d00c142897bad49167b6ec0ddabf0a",
-                  "count": 79,
+                  "all_values_sha256": "afa840978fa8ae3c9c5c78efa7e126e926482e4f5581a39d035e935f47ace9bb",
+                  "count": 77,
                   "witnesses": [
                     "",
                     "",
@@ -86668,8 +85002,8 @@
                   ]
                 },
                 "sample_sources": {
-                  "all_values_sha256": "f6ede0e1235676c67c13074c80c9aef9138129acf3e76db3cb42c5933496afe8",
-                  "count": 79,
+                  "all_values_sha256": "1ea912f0fe76877043d26a2342576a4d6a4f70279d74c28cdeefe84c497d9d88",
+                  "count": 77,
                   "witnesses": [
                     [
                       "execution_history",
@@ -86706,11 +85040,11 @@
                   ]
                 }
               },
-              "expected_compute_credits": 0.11200502194936708,
+              "expected_compute_credits": 0.11173021297402598,
               "expected_export_credits": 0.0,
               "key": "pools",
-              "runs": 592,
-              "total_credits": 66.30697299402532
+              "runs": 574,
+              "total_credits": 64.13314224709092
             },
             {
               "estimate_evidence": {
@@ -86719,13 +85053,13 @@
                   "free_hours": 168.0,
                   "margin_fraction": 0.5,
                   "max_age_hours": 720.0,
-                  "max_factor": 1.4953569823621176
+                  "max_factor": 1.4680999826650565
                 },
                 "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.1181877202,
+                "cost_mean_pooled_credits": 0.1182264705,
                 "cost_min_credits": 0.101099761,
                 "cost_observed_max_credits": 0.226736125,
-                "full_evidence_sha256": "6e750e6ef673b92793186f8bfab3e840a5e1927158bd4a0cfa42d523af2cff06",
+                "full_evidence_sha256": "32255a035b47a9ebe05e38ea5f1a3fa545102c075d411c7185662e530182a610",
                 "identity": {
                   "engine": "medium",
                   "parameters": "",
@@ -86735,10 +85069,10 @@
                 "lookback_scaling": null,
                 "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
                 "pool_counts": {
-                  "exact_stale": 20,
+                  "exact_stale": 21,
                   "exact_undated": 0,
                   "exact_unknown_cost": 0,
-                  "exact_usable": 15,
+                  "exact_usable": 14,
                   "family_blocked": 0,
                   "family_usable": 0,
                   "matching_rows": 35,
@@ -86746,36 +85080,36 @@
                   "transfer_usable": 0
                 },
                 "pool_summary": {
-                  "deduped_rows": 2657,
+                  "deduped_rows": 2663,
                   "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3670,
+                  "raw_rows": 3676,
                   "skipped": {}
                 },
                 "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
                 "requested_day_offset_days": null,
                 "requested_lookback_hours": null,
                 "sample_ages_hours": {
-                  "all_values_sha256": "852a82973514b5fe0c03dcad9f27e9e3589aa90487913fef1279ae5b63fba172",
-                  "count": 15,
+                  "all_values_sha256": "02eef2809b48621c3d8229504f39753ace015e67350e0451af98e2f4b0e86935",
+                  "count": 14,
                   "witnesses": [
-                    714.8741085277777,
-                    667.3557326013888,
-                    616.6450687872223,
-                    584.5828603494444,
-                    191.0132844386111,
-                    136.0117536772222,
-                    85.2746198936111,
-                    35.52804292194445
+                    684.7823808622222,
+                    634.0717170480556,
+                    602.0095086102777,
+                    553.9303675844444,
+                    208.43993269944443,
+                    153.43840193805556,
+                    102.70126815444443,
+                    52.95469118277777
                   ]
                 },
                 "sample_execution_ids": {
-                  "all_values_sha256": "01634b914a3dd18818d4ee0d476caffcd5883036beff38bb1774c1e4193da32b",
-                  "count": 15,
+                  "all_values_sha256": "a62ebd8b06feaac82be25b04a17320c33d5346bec6542b92f6df750693830406",
+                  "count": 14,
                   "witnesses": [
-                    "01M72V4KFKV8AWED8ERSRCTPRF",
                     "01M77Y94AJZ0Y4EE2BHTT7VW6R",
                     "01M7DCCBZBSNCAQ9BYKQN38PQC",
                     "01M7GTETQ510PSKEZDVQZQ0RCA",
+                    "01M7NZGYY8Y5P8W20MSP5FHJ9M",
                     "01M8V1NNKQ0D22H6JYNACF2FNW",
                     "01M90YGAG4Z8T0SJZZVX2XHJ4E",
                     "01M96CPF3N25P6BWYZTPA7PZH7",
@@ -86783,8 +85117,8 @@
                   ]
                 },
                 "sample_parameters": {
-                  "all_values_sha256": "81cc4a4dcc1ec2789cb08556cafdb66bc0a7494d789004c187873fca5fb34ea6",
-                  "count": 15,
+                  "all_values_sha256": "3cab864f433db5e2b6ee761624dbde9a32dc8271a9d8283954e329449b695ea3",
+                  "count": 14,
                   "witnesses": [
                     "",
                     "",
@@ -86797,8 +85131,8 @@
                   ]
                 },
                 "sample_sources": {
-                  "all_values_sha256": "262b510ade264cc03362a2adf3f96310c9322a75396ff90f9f72876c8ce6ac21",
-                  "count": 15,
+                  "all_values_sha256": "621d110f3e1ea6a66eee9bb0bbfb491f02045a0c93a5bc725b683e5220b4f97e",
+                  "count": 14,
                   "witnesses": [
                     [
                       "execution_history",
@@ -86835,11 +85169,11 @@
                   ]
                 }
               },
-              "expected_compute_credits": 0.1181877202,
+              "expected_compute_credits": 0.1182264705,
               "expected_export_credits": 0.0,
               "key": "network",
-              "runs": 25,
-              "total_credits": 2.9546930049999998
+              "runs": 24,
+              "total_credits": 2.837435292
             },
             {
               "estimate_evidence": {
@@ -86848,13 +85182,13 @@
                   "free_hours": 168.0,
                   "margin_fraction": 0.5,
                   "max_age_hours": 720.0,
-                  "max_factor": 1.487289012599386
+                  "max_factor": 1.4610671792544787
                 },
                 "calendar_translation": null,
-                "cost_mean_pooled_credits": 0.1778696479090909,
+                "cost_mean_pooled_credits": 0.17779210772727272,
                 "cost_min_credits": 0.039217295,
                 "cost_observed_max_credits": 0.471941177,
-                "full_evidence_sha256": "6e81ac6cfa547a70573785e85bbd3708b881d7808da01634edb03778c3642fc3",
+                "full_evidence_sha256": "ba5ffa14749a7f8788c532eb2ed716b24694fd93d64f049ae38e668db2333d42",
                 "identity": {
                   "engine": "medium",
                   "parameters": "",
@@ -86864,51 +85198,51 @@
                 "lookback_scaling": null,
                 "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
                 "pool_counts": {
-                  "exact_stale": 22,
+                  "exact_stale": 23,
                   "exact_undated": 0,
                   "exact_unknown_cost": 0,
                   "exact_usable": 11,
                   "family_blocked": 0,
                   "family_usable": 0,
-                  "matching_rows": 33,
+                  "matching_rows": 34,
                   "transfer_blocked": 0,
                   "transfer_usable": 0
                 },
                 "pool_summary": {
-                  "deduped_rows": 2657,
+                  "deduped_rows": 2663,
                   "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3670,
+                  "raw_rows": 3676,
                   "skipped": {}
                 },
                 "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
                 "requested_day_offset_days": null,
                 "requested_lookback_hours": null,
                 "sample_ages_hours": {
-                  "all_values_sha256": "e56ad29615ede058e5725331b1a6bdd0895d2586d3d9d1f5cfe3dd1e3c2bab92",
+                  "all_values_sha256": "0299e4effb819e3ad45ea90916cacdf9d7b7e2010af87288832d2f693f992ffa",
                   "count": 11,
                   "witnesses": [
-                    705.9670699097222,
-                    659.5915117388888,
-                    486.7638351883333,
-                    439.2782138408333,
-                    225.53276197555556,
-                    164.53253863666666,
-                    114.66139407194444,
-                    56.72776468361111
+                    677.0181658969444,
+                    504.19048934638886,
+                    456.70486799888886,
+                    403.4285157847222,
+                    181.95919279472224,
+                    132.08804823,
+                    74.15441884166667,
+                    17.4151781375
                   ]
                 },
                 "sample_execution_ids": {
-                  "all_values_sha256": "01440e273537b90bb2670d89179b6619399f11ab795b78a23f394c5e6eed8330",
+                  "all_values_sha256": "988863c33c257405b9e7e3630debf3f6f7f5dd244e85b20aced5013a7a5b040e",
                   "count": 11,
                   "witnesses": [
-                    "01M73SQ3R8BTAT1QBQMQPQT6WE",
                     "01M78RY48AT8E2Q6HQ3KAGG4TW",
                     "01M7VA9GHY8M9C58ZFSJ3XM6Q2",
                     "01M80DAEWRAXZ523PHWAES2TTJ",
-                    "01M8QB5516PD7YRKG1ZCS8098A",
+                    "01M8647HYW9AKVPPT1P4M451HQ",
                     "01M8XWJPK200WF6H7XCRV3M25C",
                     "01M937SWZBHXAA1K2E42GBF3P3",
-                    "01M99EPN2TM3CK6NH335T9JN42"
+                    "01M99EPN2TM3CK6NH335T9JN42",
+                    "01M9FHG7FPRB3N6YV1PJ6T734K"
                   ]
                 },
                 "sample_parameters": {
@@ -86964,11 +85298,11 @@
                   ]
                 }
               },
-              "expected_compute_credits": 0.1778696479090909,
+              "expected_compute_credits": 0.17779210772727272,
               "expected_export_credits": 0.0,
               "key": "commercial",
-              "runs": 25,
-              "total_credits": 4.446741197727273
+              "runs": 24,
+              "total_credits": 4.267010585454545
             },
             {
               "estimate_evidence": {
@@ -86977,13 +85311,13 @@
                   "free_hours": 168.0,
                   "margin_fraction": 0.5,
                   "max_age_hours": 720.0,
-                  "max_factor": 1.2879303315458936
+                  "max_factor": 1.3037153497833636
                 },
                 "calendar_translation": null,
                 "cost_mean_pooled_credits": 7.018970589,
                 "cost_min_credits": 7.018970589,
                 "cost_observed_max_credits": 7.018970589,
-                "full_evidence_sha256": "89540a121b27c1745b64b270f464c2fa73f19d34ae5fd9b308e595b4e0241f90",
+                "full_evidence_sha256": "47a2cd6f56c65ecd7f821bf546d3d73f5a4e7395e47a27c1ae55104591a0830c",
                 "identity": {
                   "engine": "medium",
                   "parameters": "{\"lookback_days\":30}",
@@ -87004,16 +85338,16 @@
                   "transfer_usable": 0
                 },
                 "pool_summary": {
-                  "deduped_rows": 2657,
+                  "deduped_rows": 2663,
                   "duplicate_cost_conflicts": 0,
-                  "raw_rows": 3670,
+                  "raw_rows": 3676,
                   "skipped": {}
                 },
                 "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
                 "requested_day_offset_days": null,
                 "requested_lookback_hours": null,
                 "sample_ages_hours": [
-                  485.8750860266667
+                  503.3017461608333
                 ],
                 "sample_execution_ids": [
                   "01M7VDAR0GY0MBBHR4NK0HY8WE"
@@ -87035,31 +85369,31 @@
               "total_credits": 28.382722356000002
             }
           ],
-          "expected_credits": 604.1855083743926,
+          "expected_credits": 592.3836405017245,
           "independently_unpriced_domains": []
         },
         "guard_credits": 3000.0,
         "operation_approval": {
           "approval_ref": "user-standing-autonomy-20261020",
-          "approved_at_utc": "2026-12-10T08:35:07.488597Z",
-          "estimate_evidence": "{\"aging\": {\"applied\": true, \"free_hours\": 168.0, \"margin_fraction\": 0.5, \"max_age_hours\": 720.0, \"max_factor\": 1.4602822540559581}, \"calendar_translation\": null, \"cost_mean_pooled_credits\": 0.131176471, \"cost_min_credits\": 0.061088236, \"cost_observed_max_credits\": 0.201264706, \"full_evidence_sha256\": \"3376747de452ae642c41367cefcc04581195dc28e87d6ba8a8685b0a275e08e8\", \"identity\": {\"engine\": \"medium\", \"parameters\": \"{\\\"lookback_hours\\\":28}\", \"query_id\": \"8894132\", \"shape_version\": null}, \"lookback_scaling\": null, \"method\": \"exact_identity_empirical_envelope_mean_plus_3sigma\", \"pool_counts\": {\"exact_stale\": 1, \"exact_undated\": 0, \"exact_unknown_cost\": 0, \"exact_usable\": 2, \"family_blocked\": 0, \"family_usable\": 0, \"matching_rows\": 56, \"transfer_blocked\": 26, \"transfer_usable\": 27}, \"pool_summary\": {\"deduped_rows\": 2657, \"duplicate_cost_conflicts\": 0, \"raw_rows\": 3670, \"skipped\": {}}, \"quote_basis\": \"credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution\", \"requested_day_offset_days\": null, \"requested_lookback_hours\": 28.0, \"sample_ages_hours\": [676.1516084777777, 164.54434742194445], \"sample_execution_ids\": [\"01M7702NSZFSPX67GD76SAF8Z7\", \"01M8XWH2Z77P0JAWXCY240R75M\"], \"sample_parameters\": [\"{\\\"lookback_hours\\\":28}\", \"{\\\"lookback_hours\\\":28}\"], \"sample_sources\": [[\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"]]}",
+          "approved_at_utc": "2026-12-11T02:00:43.946844Z",
+          "estimate_evidence": "{\"aging\": {\"applied\": true, \"free_hours\": 168.0, \"margin_fraction\": 0.5, \"max_age_hours\": 720.0, \"max_factor\": 1.499768554322162}, \"calendar_translation\": null, \"cost_mean_pooled_credits\": 0.1335065365, \"cost_min_credits\": 0.028735295, \"cost_observed_max_credits\": 1.480617648, \"full_evidence_sha256\": \"a89a65ffbd5da83d80d7d02332c083130c6872bac05764755eb49e97c1de3bad\", \"identity\": {\"engine\": \"medium\", \"parameters\": \"{\\\"lookback_hours\\\":26}\", \"query_id\": \"8894132\", \"shape_version\": null}, \"lookback_scaling\": null, \"method\": \"exact_identity_empirical_envelope_mean_plus_3sigma\", \"pool_counts\": {\"exact_stale\": 18, \"exact_undated\": 0, \"exact_unknown_cost\": 0, \"exact_usable\": 18, \"family_blocked\": 0, \"family_usable\": 0, \"matching_rows\": 57, \"transfer_blocked\": 9, \"transfer_usable\": 12}, \"pool_summary\": {\"deduped_rows\": 2663, \"duplicate_cost_conflicts\": 0, \"raw_rows\": 3676, \"skipped\": {}}, \"quote_basis\": \"credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution\", \"requested_day_offset_days\": null, \"requested_lookback_hours\": 26.0, \"sample_ages_hours\": {\"all_values_sha256\": \"3d6d809e6c05d39b8f25e04e618b9b617ecc195d20f232863f07e3f13537bd00\", \"count\": 18, \"witnesses\": [719.7444839716667, 672.1956019941667, 647.4701954688888, 595.7659270516666, 141.28642326333335, 119.16069938527778, 96.65211664833333, 44.379939351666664]}, \"sample_execution_ids\": {\"all_values_sha256\": \"fb29fb6d5f33990f8f7fc1e3629f1147ad06aa1ed5f33ea018e9d388d9dde24d\", \"count\": 18, \"witnesses\": [\"01M7467XN28GTG8ZW6RXWYV4Z7\", \"01M799FRJHRRY4QJAMESP2Y1ZX\", \"01M7BYC6T1B3EQEPQWZDGHQ2TC\", \"01M7HFWM3PHZX3FX53TM4FCQEZ\", \"01M92878AKPH0SKVZ1DBD0TAWZ\", \"01M94M5ZJ3NTS7Z15M0MY983TY\", \"01M971EYF9ZH44KB95VBVPBXD5\", \"01M9CMXQNW4237TJB97J29CYNG\"]}, \"sample_parameters\": {\"all_values_sha256\": \"4d8cdf8747222714d7054b227c282a761f8a462eb220879f10951432ef9c86a7\", \"count\": 18, \"witnesses\": [\"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\", \"{\\\"lookback_hours\\\":26}\"]}, \"sample_sources\": {\"all_values_sha256\": \"8c7020e280dcb3e0d1f6aa2b1f15361f8ff00e23c1ea20364fcd0eb40b1b1104\", \"count\": 18, \"witnesses\": [[\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"], [\"execution_history\", \"financial_journal\"]]}}",
           "execution_id": null,
           "financial_authority": false,
           "kind": "execution",
-          "operation_id": "ef4b1d62565d4e7180ccd2c26e3701d6",
+          "operation_id": "65e7c02c3f2746c8802d497ea8c967f9",
           "performance": "medium",
           "query_id": 8894132,
           "query_parameters": {
-            "lookback_hours": 28
+            "lookback_hours": 26
           },
           "query_version": 12,
-          "quote_credits": 0.38294765714329626,
+          "quote_credits": 1.670575556828384,
           "shape_version": null,
           "sql_sha256": "5e0fa23ce398cc2f1a4b16c230b685ee73e3b1a1c77c1f777fbbd61fdec2975d",
-          "valid_until_utc": "2026-12-10T08:50:07.488597Z"
+          "valid_until_utc": "2026-12-11T02:15:43.946844Z"
         },
         "operation_quote": {
-          "cost_estimate_credits": 0.38294765714329626,
+          "cost_estimate_credits": 1.670575556828384,
           "estimate_is_authority": false,
           "estimate_is_hard_cap": false,
           "evidence": {
@@ -87068,78 +85402,136 @@
               "free_hours": 168.0,
               "margin_fraction": 0.5,
               "max_age_hours": 720.0,
-              "max_factor": 1.4602822540559581
+              "max_factor": 1.499768554322162
             },
             "calendar_translation": null,
-            "cost_mean_pooled_credits": 0.131176471,
-            "cost_min_credits": 0.061088236,
-            "cost_observed_max_credits": 0.201264706,
-            "full_evidence_sha256": "3376747de452ae642c41367cefcc04581195dc28e87d6ba8a8685b0a275e08e8",
+            "cost_mean_pooled_credits": 0.1335065365,
+            "cost_min_credits": 0.028735295,
+            "cost_observed_max_credits": 1.480617648,
+            "full_evidence_sha256": "a89a65ffbd5da83d80d7d02332c083130c6872bac05764755eb49e97c1de3bad",
             "identity": {
               "engine": "medium",
-              "parameters": "{\"lookback_hours\":28}",
+              "parameters": "{\"lookback_hours\":26}",
               "query_id": "8894132",
               "shape_version": null
             },
             "lookback_scaling": null,
             "method": "exact_identity_empirical_envelope_mean_plus_3sigma",
             "pool_counts": {
-              "exact_stale": 1,
+              "exact_stale": 18,
               "exact_undated": 0,
               "exact_unknown_cost": 0,
-              "exact_usable": 2,
+              "exact_usable": 18,
               "family_blocked": 0,
               "family_usable": 0,
-              "matching_rows": 56,
-              "transfer_blocked": 26,
-              "transfer_usable": 27
+              "matching_rows": 57,
+              "transfer_blocked": 9,
+              "transfer_usable": 12
             },
             "pool_summary": {
-              "deduped_rows": 2657,
+              "deduped_rows": 2663,
               "duplicate_cost_conflicts": 0,
-              "raw_rows": 3670,
+              "raw_rows": 3676,
               "skipped": {}
             },
             "quote_basis": "credible estimate from local evidence; not a cap, not a guarantee and not spending authority - actual charge is knowable only after execution",
             "requested_day_offset_days": null,
-            "requested_lookback_hours": 28.0,
-            "sample_ages_hours": [
-              676.1516084777777,
-              164.54434742194445
-            ],
-            "sample_execution_ids": [
-              "01M7702NSZFSPX67GD76SAF8Z7",
-              "01M8XWH2Z77P0JAWXCY240R75M"
-            ],
-            "sample_parameters": [
-              "{\"lookback_hours\":28}",
-              "{\"lookback_hours\":28}"
-            ],
-            "sample_sources": [
-              [
-                "execution_history",
-                "financial_journal"
-              ],
-              [
-                "execution_history",
-                "financial_journal"
+            "requested_lookback_hours": 26.0,
+            "sample_ages_hours": {
+              "all_values_sha256": "3d6d809e6c05d39b8f25e04e618b9b617ecc195d20f232863f07e3f13537bd00",
+              "count": 18,
+              "witnesses": [
+                719.7444839716667,
+                672.1956019941667,
+                647.4701954688888,
+                595.7659270516666,
+                141.28642326333335,
+                119.16069938527778,
+                96.65211664833333,
+                44.379939351666664
               ]
-            ]
+            },
+            "sample_execution_ids": {
+              "all_values_sha256": "fb29fb6d5f33990f8f7fc1e3629f1147ad06aa1ed5f33ea018e9d388d9dde24d",
+              "count": 18,
+              "witnesses": [
+                "01M7467XN28GTG8ZW6RXWYV4Z7",
+                "01M799FRJHRRY4QJAMESP2Y1ZX",
+                "01M7BYC6T1B3EQEPQWZDGHQ2TC",
+                "01M7HFWM3PHZX3FX53TM4FCQEZ",
+                "01M92878AKPH0SKVZ1DBD0TAWZ",
+                "01M94M5ZJ3NTS7Z15M0MY983TY",
+                "01M971EYF9ZH44KB95VBVPBXD5",
+                "01M9CMXQNW4237TJB97J29CYNG"
+              ]
+            },
+            "sample_parameters": {
+              "all_values_sha256": "4d8cdf8747222714d7054b227c282a761f8a462eb220879f10951432ef9c86a7",
+              "count": 18,
+              "witnesses": [
+                "{\"lookback_hours\":26}",
+                "{\"lookback_hours\":26}",
+                "{\"lookback_hours\":26}",
+                "{\"lookback_hours\":26}",
+                "{\"lookback_hours\":26}",
+                "{\"lookback_hours\":26}",
+                "{\"lookback_hours\":26}",
+                "{\"lookback_hours\":26}"
+              ]
+            },
+            "sample_sources": {
+              "all_values_sha256": "8c7020e280dcb3e0d1f6aa2b1f15361f8ff00e23c1ea20364fcd0eb40b1b1104",
+              "count": 18,
+              "witnesses": [
+                [
+                  "execution_history",
+                  "financial_journal"
+                ],
+                [
+                  "execution_history",
+                  "financial_journal"
+                ],
+                [
+                  "execution_history",
+                  "financial_journal"
+                ],
+                [
+                  "execution_history",
+                  "financial_journal"
+                ],
+                [
+                  "execution_history",
+                  "financial_journal"
+                ],
+                [
+                  "execution_history",
+                  "financial_journal"
+                ],
+                [
+                  "execution_history",
+                  "financial_journal"
+                ],
+                [
+                  "execution_history",
+                  "financial_journal"
+                ]
+              ]
+            }
           },
-          "expected_credits": 0.131176471,
+          "expected_credits": 0.1335065365,
           "kind": "execution",
-          "now_utc": "2026-12-10T08:35:05.316256Z",
+          "now_utc": "2026-12-11T02:00:40.455613Z",
           "reasons": [],
           "status": "estimated"
         },
         "period_end": "2027-01-04T00:00:00Z",
         "period_start": "2026-12-04T00:00:00Z",
-        "projected_period_credits": 657.3895083743926,
+        "projected_period_credits": 646.2496405017245,
         "standing_usage": {
           "credits_included": 4000.0,
-          "credits_used": 53.204,
+          "credits_used": 53.866,
           "exact_end": true,
-          "observed_at_utc": "2026-12-10T08:35:05.352421Z",
+          "observed_at_utc": "2026-12-11T02:00:40.514341Z",
           "period_end_utc": "2027-01-04T00:00:00Z",
           "period_start_utc": "2026-12-04T00:00:00Z",
           "provider": {
@@ -87153,27 +85545,27 @@
             "billingPeriodEnd": "2027-01-04T00:00:00.000Z",
             "billingPeriodStart": "2026-12-04T00:00:00.000Z",
             "creditsQuota": 4000,
-            "creditsUsed": 53.204,
+            "creditsUsed": 53.866,
             "subscriptionPlanName": "analyst_fluid_engine_v2"
           }
         },
         "target_credits": 2500
       },
-      "completed_at_utc": "2026-12-10T08:35:18.793429666Z",
-      "continuous_coverage_end_utc": "2026-12-10T08:35:18Z",
+      "completed_at_utc": "2026-12-11T02:00:59.509228651Z",
+      "continuous_coverage_end_utc": "2026-12-11T02:00:59Z",
       "continuous_coverage_start_utc": "2026-09-28T07:54:45Z",
       "estimated_export_credits": 0.0,
-      "execution_cost_credits": 0.058147059,
-      "execution_ended_at": "2026-12-10T08:35:18.793429666Z",
-      "execution_id": "01M9FHFA3W4XCM4SFCS941ZCAR",
-      "execution_started_at": "2026-12-10T08:35:16.072067244Z",
+      "execution_cost_credits": 0.049205883,
+      "execution_ended_at": "2026-12-11T02:00:59.509228651Z",
+      "execution_id": "01M9HD9ZAHE8PDJRJ72JFBSCCT",
+      "execution_started_at": "2026-12-11T02:00:55.677660549Z",
       "export_points": 0,
       "export_wire_bytes": 0,
-      "financial_attempt_id": "ef4b1d62565d4e7180ccd2c26e3701d6",
+      "financial_attempt_id": "65e7c02c3f2746c8802d497ea8c967f9",
       "performance": "medium",
       "query_id": 8894132,
       "query_parameters": {
-        "lookback_hours": 28
+        "lookback_hours": 26
       },
       "result_metadata": {
         "column_names": [
@@ -87213,8 +85605,8 @@
           "bigint"
         ],
         "datapoint_count": 0,
-        "execution_time_millis": 2721,
-        "pending_time_millis": 362,
+        "execution_time_millis": 3831,
+        "pending_time_millis": 300,
         "result_set_bytes": 0,
         "row_count": 0,
         "total_result_set_bytes": 0,
